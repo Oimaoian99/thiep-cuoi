@@ -1,4 +1,4 @@
-/* Nội dung thiệp — file này do editor.html tạo ra (00:42:11 4/12/2026). */
+/* Nội dung thiệp — file này do editor.html tạo ra (00:47:39 4/12/2026). */
 window.CARD_DATA = {
  "version": 1,
  "main": {
@@ -181,14 +181,14 @@ window.CARD_DATA = {
   "IMG_QR1": {
    "url": "assets/uploads/qr1-12blniiq5r.webp",
    "offsetX": 0,
-   "offsetY": 26,
-   "scale": 1.25
+   "offsetY": 29,
+   "scale": 1.2
   },
   "IMG_QR2": {
    "url": "assets/uploads/qr2-mut7tvn3b.webp",
    "offsetX": 0,
    "offsetY": -62,
-   "scale": 1.6
+   "scale": 1.7
   }
  },
  "album": [

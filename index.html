@@ -485,7 +485,8 @@
     <audio id="audio_music" style="display:none"></audio>
 
     <script src="js/config.js"></script>
-    <script src="js/card-data.js"></script>
+    <script>/* luôn tải nội dung thiệp mới nhất, không dùng bản trình duyệt lưu tạm */
+        document.write('<script src="js/card-data.js?t=' + Date.now() + '"><\/script>');</script>
     <script src="js/runtime/apply-data.js?v=4"></script>
     <script src="js/api-config.js?v=5"></script>
     <script src="js/runtime/local-api.js?v=5"></script>
