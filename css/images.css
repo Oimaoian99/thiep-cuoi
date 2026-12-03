@@ -1,0 +1,51 @@
+/* Photo crops/offsets exactly as configured on the original card */
+
+#IMG_DAU .ladi-image-background{background-image:url('../assets/images/hero-couple.webp')!important;background-size:110%!important;background-position:calc(50% + 16px) calc(50% + 37px)!important;background-repeat:no-repeat!important}
+
+@media(min-width:768px){#IMG_DAU .ladi-image-background{background-size:115%!important;background-position:calc(50% + 14px) calc(50% + 54px)!important}
+}
+
+#IMG_CHURE .ladi-image-background{background-image:url('../assets/images/groom.webp')!important;background-size:100%!important;background-position:calc(50% + 0px) calc(50% + 0px)!important;background-repeat:no-repeat!important}
+
+#IMG_CODAU .ladi-image-background{background-image:url('../assets/images/bride.webp')!important;background-size:195%!important;background-position:calc(50% + 5px) calc(50% + 16px)!important;background-repeat:no-repeat!important}
+
+@media(min-width:768px){#IMG_CODAU .ladi-image-background{background-size:220%!important;background-position:calc(50% + 10px) calc(50% + 26px)!important}
+}
+
+#IMG_MOI .ladi-image-background{background-image:url('../assets/images/invitation.webp')!important;background-size:100%!important;background-position:calc(50% + 1px) calc(50% + 23px)!important;background-repeat:no-repeat!important}
+
+@media(min-width:768px){#IMG_MOI .ladi-image-background{background-size:100%!important;background-position:calc(50% + 0px) calc(50% + 21px)!important}
+}
+
+#IMG_KY .ladi-image-background{background-image:url('../assets/images/signature-backdrop.webp')!important;background-size:100%!important;background-position:calc(50% + 0px) calc(50% + 0px)!important;background-repeat:no-repeat!important}
+
+#IMG_XN .ladi-image-background{background-image:url('../assets/images/rsvp.webp')!important;background-size:100%!important;background-position:calc(50% + -7px) calc(50% + 81px)!important;background-repeat:no-repeat!important}
+
+@media(min-width:768px){#IMG_XN .ladi-image-background{background-size:100%!important;background-position:calc(50% + -4px) calc(50% + 93px)!important}
+}
+
+#IMG_KET .ladi-image-background{background-image:url('../assets/images/thank-you.webp')!important;background-size:100%!important;background-position:calc(50% + 0px) calc(50% + 0px)!important;background-repeat:no-repeat!important}
+
+@media(min-width:768px){#IMG_KET .ladi-image-background{background-size:105%!important;background-position:calc(50% + 9px) calc(50% + 0px)!important}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

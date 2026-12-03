@@ -1,0 +1,62 @@
+/* Calendar widget base styles.
+   The original file (www.27biggroup.com/librarywedding/cardWedding/all/calendar.css) is not CORS-readable,
+   so these rules were rebuilt from the computed styles measured on the live page (330 × 250 widget). */
+.calendar-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+    width: 100%;
+    margin: 0 auto;
+    border-radius: 10px;
+    text-align: center;
+    background: transparent;
+    overflow: hidden;
+}
+.calendar-header {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2%;
+    border-radius: 10px 10px 0 0;
+    background: transparent;
+}
+.calendar-header > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 900;
+    line-height: 1.6;
+    color: #B3BBD6;
+}
+.calendar-body {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 1%;
+    padding: 0 10px 10px;
+}
+.calendar-day {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #E6EAF7;
+}
+.calendar-day.empty { opacity: .35; }
+.calendar-day.selected {
+    background: #E8ECF8;
+    color: #0B0F1F;
+    font-weight: 700;
+}
+
+/* tablet / desktop sizes measured on the live page */
+@media (min-width: 769px) {
+    .calendar-header { height: 40px; }
+    .calendar-header > div { font-size: 25px; line-height: 40px; }
+    .calendar-wrapper { height: 250px; }
+    .calendar-body { height: 210px; }
+    .calendar-day { height: 38px; font-size: 25px; line-height: 40px; }
+    .calendar-day.selected { line-height: 1.6; }
+}

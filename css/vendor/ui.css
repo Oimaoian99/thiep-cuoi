@@ -1,0 +1,21 @@
+.active-edit {
+    outline: 2px dashed red;
+}
+
+.visible_mode_hide {
+    display: none;
+}
+
+.sec-row-info {
+    line-height: 1.5;
+}
+
+/* ══ 2026-11-26 — iPhone / iPad: KHÔNG tự phóng to trang khi bấm vào ô nhập ══════════════════════════════════════════════
+   Safari trên iOS phóng to cả trang khi ô nhập có cỡ chữ < 16px (user gặp ở khung chat trang chủ 27bigcode.com). Chỉ áp trên iOS
+   (-webkit-touch-callout chỉ iOS có) — máy tính / Android giữ nguyên. max(16px, 1em): ô nào vốn chữ to hơn thì giữ.
+   KHÔNG dùng maximum-scale=1 trong thẻ viewport: Android sẽ cấm luôn người dùng tự phóng to (hại người mắt kém).
+   Cùng một khối ở tệp CSS chính của mọi site — sửa một chỗ thì sửa hết (tìm "KHÔNG tự phóng to trang khi bấm vào ô nhập"). */
+@supports (-webkit-touch-callout: none) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="image"]):not([type="hidden"]),
+  textarea, select { font-size: max(16px, 1em) !important; }
+}

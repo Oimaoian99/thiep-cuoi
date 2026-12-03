@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kính mời Quý Khách tới dự tiệc cưới của Minh Tuấn - Thu Hà</title>
+    <meta name="description" content="Trân trọng kính mời tham dự lễ cưới của chúng tôi">
+    <meta name="theme-color" content="#02030A">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Kính mời Quý Khách tới dự tiệc cưới của Minh Tuấn - Thu Hà">
+    <meta property="og:description" content="Trân trọng kính mời tham dự lễ cưới của chúng tôi">
+    <meta property="og:image" content="assets/images/hero-couple.webp">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+    <!-- platform base styles (original files) -->
+    <link rel="stylesheet" href="css/vendor/ui.css">
+    <link rel="stylesheet" href="css/vendor/story-design.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/vendor/code.css">
+    <link rel="stylesheet" href="css/vendor/calendar.css">
+    <!-- "Màn Sao Rơi" template -->
+    <link rel="stylesheet" href="css/template.css">
+    <link rel="stylesheet" href="css/template-popup.css">
+    <link rel="stylesheet" href="css/vendor/kyTen.css">
+    <!-- widget styles the builder runtime injects at load -->
+    <link rel="stylesheet" href="css/widgets.css">
+    <link rel="stylesheet" href="css/images.css">
+</head>
+<body class="sr-khoa">
+
+<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0">
+<defs>
+<symbol id="sr-goc" viewBox="0 0 40 40">
+<path d="M2 30V8a6 6 0 0 1 6-6h22" fill="none" opacity=".7" stroke="currentColor" stroke-linecap="round" stroke-width="1"></path>
+<path d="M8 1.5l1.1 4.4 4.4 1.1-4.4 1.1L8 12.5 6.9 8.1 2.5 7 6.9 5.9z" fill="currentColor"></path>
+</symbol>
+<symbol id="sr-chom-sao" viewBox="0 0 90 60">
+<path d="M4 50L22 34L40 40L58 16L84 8M40 40L48 56" fill="none" opacity=".55" stroke="currentColor" stroke-dasharray="2 3" stroke-width=".7"></path>
+<g fill="currentColor"><circle class="d1" cx="4" cy="50" r="1.6"></circle><circle class="d2" cx="22" cy="34" r="2.2"></circle><circle class="d3" cx="40" cy="40" r="1.5"></circle><circle class="d1" cx="58" cy="16" r="2.4"></circle><circle class="d2" cx="84" cy="8" r="1.7"></circle><circle class="d3" cx="48" cy="56" r="1.3"></circle></g>
+</symbol>
+<symbol id="sr-sao" viewBox="0 0 20 20">
+<path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2z" fill="currentColor"></path>
+</symbol>
+</defs>
+</svg>
+<canvas aria-hidden="true" id="srNen"></canvas>
+<canvas aria-hidden="true" id="srHat"></canvas>
+<div aria-label="Thiệp mời cưới" class="sr-cua UIopenCard" data-thoi-gian="2200" id="srCua" role="dialog">
+<div class="sr-man">
+<div class="sr-kicker"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_CUA_NHAN"><p class="ladi-headline">Thiệp Mời Cưới</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-ten-cua sr-tho t1 sr-ten" id="TXT_CUA_TEN1"><h2 class="ladi-headline">Minh Tuấn</h2></div>
+<div class="sr-va-cua">&amp;</div>
+<div class="ClientEditText sr-ten-cua sr-tho t2 sr-ten" id="TXT_CUA_TEN2"><h2 class="ladi-headline">Thu Hà</h2></div>
+<div class="ClientEditText sr-ngay-cua sr-phat-sang" id="TXT_CUA_NGAY"><p class="ladi-headline">20 . 12 . 2026</p></div>
+<div class="sr-moi-cua">
+<div class="ClientEditText kinh-moi" id="TXT_CUA_KINHGUI"><p class="ladi-headline">Kính mời</p></div>
+<div class="ClientEditText class_tenKhachMoi khach-cua sr-phat-sang" id="TXT_CUA_KHACH"><h3 class="ladi-headline">Quý Khách</h3></div>
+</div>
+<div>
+<button class="sr-nut-mo Btn_opencard Btn_openMusic" id="srNutMo" type="button">Mở thiệp</button>
+</div>
+</div>
+</div>
+<div class="ladi-wraper sr" id="srThiep">
+<section class="sr-phan sr-dau" data-tmx-co-dinh="" data-tmx-ten="Phần đầu thiệp" id="SECTION_DAU">
+<div class="ladi-section-background"></div>
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_DAU_NHAN"><p class="ladi-headline">Lễ Thành Hôn</p></div><i class="sr-orn"></i></div>
+<div class="sr-quy-dao sr-hien" data-hieu-ung="phong">
+<span aria-hidden="true" class="hao-quang"></span><span aria-hidden="true" class="sao-quay"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="sao-quay s2"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="lap-lanh l1"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="lap-lanh l2"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="lap-lanh l3"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="lap-lanh l4"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="lap-lanh l5"><svg><use href="#sr-sao"></use></svg></span>
+<div class="ClientEditImage tmx-anh-trong tmx-bo-qua anh-tron" id="IMG_DAU"><div class="ladi-image"><div class="ladi-image-background"></div></div></div>
+<span aria-hidden="true" class="vet-sang"></span>
+</div>
+<div class="sr-ten-cap">
+<div class="ClientEditText sr-ten sr-hien" data-hieu-ung="trai" id="TXT_DAU_TEN1"><h1 class="ladi-headline">Minh Tuấn</h1></div>
+<div class="sr-va sr-hien" data-hieu-ung="phong">&amp;</div>
+<div class="ClientEditText sr-ten sr-hien" data-hieu-ung="phai" id="TXT_DAU_TEN2"><h1 class="ladi-headline">Thu Hà</h1></div>
+</div>
+<div class="ClientEditText sr-ngay-dau sr-phat-sang sr-hien" data-hieu-ung="len" id="TXT_DAU_NGAY"><p class="ladi-headline">20 . 12 . 2026</p></div>
+<div class="ClientEditText sr-am-dau sr-hien" data-hieu-ung="len" id="TXT_DAU_AM"><p class="ladi-paragraph">Nhằm ngày 12 tháng 11 năm Bính Ngọ</p></div>
+<div class="ClientEditText sr-cau-dau sr-hien" data-hieu-ung="len" id="TXT_DAU_CAU"><p class="ladi-paragraph">Giữa muôn vàn vì sao,<br/>chúng ta đã tìm thấy nhau</p></div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan SEC-BrideGroom" data-tmx-ten="Hai bên gia đình" id="SECTION_HAIHO">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_HH_NHAN"><p class="ladi-headline">Hai Họ</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_HH_TIEUDE"><h2 class="ladi-headline">Hai Bên Gia Đình</h2></div>
+</div>
+<div class="sr-gia-dinh sr-the kieu-doi sr-hien" data-hieu-ung="len" id="srGiaDinh">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div class="ben" data-ben="trai">
+<div class="ClientEditText ho" id="TXT_NT_NHAN"><p class="ladi-headline">Nhà Trai</p></div>
+<div class="ClientEditText bo-me" id="TXT_NT_BOME"><p class="ladi-paragraph">Ông Nguyễn Văn Hùng<br/>Bà Lê Thị Thu</p></div>
+<div class="ClientEditText dc" id="TXT_NT_DC"><p class="ladi-paragraph">Đống Đa, Hà Nội</p></div>
+</div>
+<div aria-hidden="true" class="giua"></div>
+<div class="ben" data-ben="phai">
+<div class="ClientEditText ho" id="TXT_NG_NHAN"><p class="ladi-headline">Nhà Gái</p></div>
+<div class="ClientEditText bo-me" id="TXT_NG_BOME"><p class="ladi-paragraph">Ông Trần Quốc Bảo<br/>Bà Phạm Thị Mai</p></div>
+<div class="ClientEditText dc" id="TXT_NG_DC"><p class="ladi-paragraph">Ba Đình, Hà Nội</p></div>
+</div>
+</div>
+<div class="ClientEditText sr-bao-tin sr-hien" data-hieu-ung="len" id="TXT_HH_BAOTIN"><p class="ladi-paragraph">Trân trọng báo tin lễ thành hôn<br/>của con chúng tôi</p></div>
+<div class="sr-doi">
+<div class="sr-hien" data-hieu-ung="trai">
+<div class="ClientEditImage tmx-anh-trong tmx-bo-qua tron-nho" id="IMG_CHURE"><div class="ladi-image"><div class="ladi-image-background"></div></div></div>
+<div class="ClientEditText vai" id="TXT_CHURE_VAI"><p class="ladi-headline">Chú Rể</p></div>
+<div class="ClientEditText ten-ben sr-ten" id="TXT_CHURE_TEN"><h3 class="ladi-headline">Minh Tuấn</h3></div>
+</div>
+<div class="sr-hien" data-hieu-ung="phai">
+<div class="ClientEditImage tmx-anh-trong tmx-bo-qua tron-nho" id="IMG_CODAU"><div class="ladi-image"><div class="ladi-image-background"></div></div></div>
+<div class="ClientEditText vai" id="TXT_CODAU_VAI"><p class="ladi-headline">Cô Dâu</p></div>
+<div class="ClientEditText ten-ben sr-ten" id="TXT_CODAU_TEN"><h3 class="ladi-headline">Thu Hà</h3></div>
+</div>
+</div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan SEC-Invite" data-tmx-ten="Lời mời" id="SECTION_MOI">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_MOI_NHAN"><p class="ladi-headline">Thư Mời</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-mot-dong sr-hien" data-hieu-ung="len" id="TXT_MOI_TIEUDE"><h2 class="ladi-headline">Trân Trọng Kính Mời</h2></div>
+</div>
+<div class="sr-thu sr-the kieu-ve sr-hien" data-hieu-ung="len">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div class="ClientEditText trang-trong" id="TXT_MOI_TT"><p class="ladi-headline">Kính mời</p></div>
+<div class="ClientEditText class_tenKhachMoi khach sr-ten" id="TXT_MOI_KHACH"><h3 class="ladi-headline">Quý Khách</h3></div>
+<div class="ClientEditText toi-du" id="TXT_MOI_TOIDU"><p class="ladi-paragraph">tới dự bữa tiệc chung vui<br/>cùng gia đình chúng tôi</p></div>
+<div class="ClientEditImage tmx-anh-trong tmx-bo-qua anh-moi" id="IMG_MOI"><div class="ladi-image"><div class="ladi-image-background"></div></div></div>
+<div class="ClientEditText vao-luc" id="TXT_MOI_VAOLUC"><p class="ladi-headline">Vào lúc</p></div>
+<div class="ClientEditText gio sr-phat-sang" id="TXT_MOI_GIO"><p class="ladi-headline">18 giờ 00</p></div>
+<div class="sr-ngay-moi">
+<div class="ClientEditText ben" id="TXT_MOI_THU"><p class="ladi-headline">Chủ Nhật</p></div>
+<div class="ClientEditText so" id="TXT_MOI_NGAY"><p class="ladi-headline">20</p></div>
+<div class="ClientEditText ben" id="TXT_MOI_THANG"><p class="ladi-headline">Tháng 12</p></div>
+</div>
+<div class="ClientEditText nam" id="TXT_MOI_NAM"><p class="ladi-headline">2026</p></div>
+<div class="ClientEditText am-lich" id="TXT_MOI_AMLICH"><p class="ladi-paragraph">(Nhằm ngày 12 tháng 11 năm Bính Ngọ)</p></div>
+<div aria-hidden="true" class="ve-cat"><i class="ve-lo trai"></i><i class="ve-lo phai"></i></div>
+<div class="ClientEditText tai" id="TXT_MOI_TAI"><p class="ladi-headline">Tại</p></div>
+<div class="ClientEditText noi sr-phat-sang" id="TXT_MOI_NOI"><p class="ladi-headline">Trung tâm Tiệc cưới</p></div>
+<div class="ClientEditText noi-ten sr-ten" id="TXT_MOI_NOI2"><p class="ladi-headline">Ngân Hà</p></div>
+<div class="ClientEditText dia-chi" id="TXT_MOI_DIACHI"><p class="ladi-paragraph">Số 88 Trần Duy Hưng, Cầu Giấy, Hà Nội</p></div>
+</div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan SEC-WeddingCeremony" data-tmx-ten="Nghi lễ" id="SECTION_NGHILE">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_NL_NHAN"><p class="ladi-headline">Nghi Lễ</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_NL_TIEUDE"><h2 class="ladi-headline">Lễ Gia Tiên</h2></div>
+</div>
+<div class="sr-ds-le tmx-nghi-le">
+<div class="sr-le sr-the kieu-vom sr-hien" data-hieu-ung="len" data-tmx-nl="1">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div aria-hidden="true" class="bieu-tuong"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="9" cy="14" r="5.5"></circle><circle cx="15" cy="14" r="5.5"></circle><path d="M9 4.5l1.5-2h3L15 4.5l-3 3z"></path></svg></div>
+<div class="ClientEditText ten-le" id="TXT_NL1_TEN"><h3 class="ladi-headline">Lễ Vu Quy</h3></div>
+<div class="ClientEditText gio-le" id="TXT_NL1_GIO"><p class="ladi-headline">08:00 · Chủ Nhật 20.12.2026</p></div>
+<div class="ClientEditText noi-le" id="TXT_NL1_NOI"><p class="ladi-paragraph">Tại tư gia nhà gái<br/>Ba Đình, Hà Nội</p></div>
+</div>
+<div class="sr-le sr-the kieu-vom sr-hien" data-hieu-ung="len" data-tmx-nl="2">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div aria-hidden="true" class="bieu-tuong"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11"></path><path d="M9 21v-6h6v6"></path></svg></div>
+<div class="ClientEditText ten-le" id="TXT_NL2_TEN"><h3 class="ladi-headline">Lễ Thành Hôn</h3></div>
+<div class="ClientEditText gio-le" id="TXT_NL2_GIO"><p class="ladi-headline">10:00 · Chủ Nhật 20.12.2026</p></div>
+<div class="ClientEditText noi-le" id="TXT_NL2_NOI"><p class="ladi-paragraph">Tại tư gia nhà trai<br/>Đống Đa, Hà Nội</p></div>
+</div>
+<div class="sr-le sr-the kieu-vom sr-hien tmx-nl-phu tmx-nl-tat" data-hieu-ung="len" data-tmx-nl="3">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div aria-hidden="true" class="bieu-tuong"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M7 3h10l-1 8a4 4 0 0 1-8 0zM12 15v6M8 21h8"></path></svg></div>
+<div class="ClientEditText ten-le" id="TXT_NL3_TEN"><h3 class="ladi-headline">Tên nghi lễ</h3></div>
+<div class="ClientEditText gio-le" id="TXT_NL3_GIO"><p class="ladi-headline">Giờ · Ngày</p></div>
+<div class="ClientEditText noi-le" id="TXT_NL3_NOI"><p class="ladi-paragraph">Địa điểm tổ chức</p></div>
+</div>
+<div class="sr-le sr-the kieu-vom sr-hien tmx-nl-phu tmx-nl-tat" data-hieu-ung="len" data-tmx-nl="4">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div aria-hidden="true" class="bieu-tuong"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg></div>
+<div class="ClientEditText ten-le" id="TXT_NL4_TEN"><h3 class="ladi-headline">Tên nghi lễ</h3></div>
+<div class="ClientEditText gio-le" id="TXT_NL4_GIO"><p class="ladi-headline">Giờ · Ngày</p></div>
+<div class="ClientEditText noi-le" id="TXT_NL4_NOI"><p class="ladi-paragraph">Địa điểm tổ chức</p></div>
+</div>
+<div class="sr-le sr-the kieu-vom sr-hien tmx-nl-phu tmx-nl-tat" data-hieu-ung="len" data-tmx-nl="5">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div aria-hidden="true" class="bieu-tuong"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M7 3h10l-1 8a4 4 0 0 1-8 0zM12 15v6M8 21h8"></path></svg></div>
+<div class="ClientEditText ten-le" id="TXT_NL5_TEN"><h3 class="ladi-headline">Tên nghi lễ</h3></div>
+<div class="ClientEditText gio-le" id="TXT_NL5_GIO"><p class="ladi-headline">Giờ · Ngày</p></div>
+<div class="ClientEditText noi-le" id="TXT_NL5_NOI"><p class="ladi-paragraph">Địa điểm tổ chức</p></div>
+</div>
+<div class="sr-le sr-the kieu-vom sr-hien tmx-nl-phu tmx-nl-tat" data-hieu-ung="len" data-tmx-nl="6">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div aria-hidden="true" class="bieu-tuong"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg></div>
+<div class="ClientEditText ten-le" id="TXT_NL6_TEN"><h3 class="ladi-headline">Tên nghi lễ</h3></div>
+<div class="ClientEditText gio-le" id="TXT_NL6_GIO"><p class="ladi-headline">Giờ · Ngày</p></div>
+<div class="ClientEditText noi-le" id="TXT_NL6_NOI"><p class="ladi-paragraph">Địa điểm tổ chức</p></div>
+</div>
+</div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan SEC-SaveTheDate" data-tmx-ten="Lịch cưới" id="SECTION_LICH">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_LICH_NHAN"><p class="ladi-headline">Save The Date</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_LICH_TIEUDE"><h2 class="ladi-headline">Lịch Cưới</h2></div>
+</div>
+<div class="sr-to-lich sr-the kieu-cua-so sr-hien" data-hieu-ung="len">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div class="ClientEditText thang-lich" id="TXT_LICH_THANG"><p class="ladi-headline">Tháng 12 · 2026</p></div>
+<div class="edit_Calendar" id="HTML_LICH">
+<div class="ladi-html-code">
+<div class="calendar-wrapper" id="calendar-wrapper">
+<div class="calendar-header">
+<div>T2</div><div>T3</div><div>T4</div><div>T5</div><div>T6</div><div>T7</div><div>CN</div>
+</div>
+<div class="calendar-body" id="calendar-body"><div class="calendar-day empty" style="background: transparent; color: rgb(230, 234, 247);">30</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">1</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">2</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">3</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">4</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">5</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">6</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">7</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">8</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">9</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">10</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">11</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">12</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">13</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">14</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">15</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">16</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">17</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">18</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">19</div><div class="calendar-day selected" style="background: rgb(232, 236, 248); color: rgb(230, 234, 247);">20</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">21</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">22</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">23</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">24</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">25</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">26</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">27</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">28</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">29</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">30</div><div class="calendar-day" style="background: transparent; color: rgb(230, 234, 247);">31</div><div class="calendar-day empty" style="background: transparent; color: rgb(230, 234, 247);">1</div><div class="calendar-day empty" style="background: transparent; color: rgb(230, 234, 247);">2</div><div class="calendar-day empty" style="background: transparent; color: rgb(230, 234, 247);">3</div></div>
+</div>
+</div>
+</div>
+</div>
+<a class="edit_AddCalendar sr-nut sr-hien" data-hieu-ung="len" href="https://calendar.google.com/calendar/u/0/r/eventedit?text=L%E1%BB%85%20c%C6%B0%E1%BB%9Bi%20Minh%20Tu%E1%BA%A5n%20%26%20Thu%20H%C3%A0&amp;dates=20261220T110000Z/20261220T150000Z&amp;details=Tr%C3%A2n%20tr%E1%BB%8Dng%20k%C3%ADnh%20m%E1%BB%9Di&amp;location=Trung%20t%C3%A2m%20Ti%E1%BB%87c%20c%C6%B0%E1%BB%9Bi%20Ng%C3%A2n%20H%C3%A0%2C%20S%E1%BB%91%2088%20Tr%E1%BA%A7n%20Duy%20H%C6%B0ng%2C%20C%E1%BA%A7u%20Gi%E1%BA%A5y%2C%20H%C3%A0%20N%E1%BB%99i" id="BTN_ADDCAL" rel="noopener" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="5"></rect><path d="M16 3v4M8 3v4M3 10h18M12 14v4M10 16h4"></path></svg>
+                Thêm vào lịch
+            </a>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan sr-dem SEC-CountDown SEC-VIP" data-tmx-ten="Đếm ngược" id="SECTION_DEMNGUOC">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_DN_NHAN"><p class="ladi-headline">Đếm Ngược</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_DN_TIEUDE"><h2 class="ladi-headline">Tới Ngày Chung Đôi</h2></div>
+</div>
+<div class="sr-cho-dem sr-hien" data-hieu-ung="phong">
+<div class="edit_countDown" data-cd-item-shape="circle" data-cd-style="horizontal" id="CD_SR" style="--cd-border-c1: #E8ECFF; --cd-shadow: rgba(232,236,255,0.35); --cd-item-bg: rgba(214,223,255,0.06); --cd-border-c2: #5B6BB0; --cd-border-w: 1px; --cd-radius: 18px; --cd-item-size: 74px;"><div class="ladi-html-code" style="color: rgb(244, 246, 253); border-radius: 18px; background: rgba(6, 9, 22, 0.55);">
+<div class="countdown-item">
+<div class="countdown-shape"><div class="countdown-number" id="cd-day" style="color: rgb(244, 246, 253);">21</div></div>
+<div class="countdown-label" style="color: rgb(179, 187, 214);">Ngày</div>
+</div>
+<span class="countdown-sep" style="color: rgb(179, 187, 214);">:</span>
+<div class="countdown-item">
+<div class="countdown-shape"><div class="countdown-number" id="cd-hour" style="color: rgb(244, 246, 253);">16</div></div>
+<div class="countdown-label" style="color: rgb(179, 187, 214);">Giờ</div>
+</div>
+<span class="countdown-sep" style="color: rgb(179, 187, 214);">:</span>
+<div class="countdown-item">
+<div class="countdown-shape"><div class="countdown-number" id="cd-min" style="color: rgb(244, 246, 253);">54</div></div>
+<div class="countdown-label" style="color: rgb(179, 187, 214);">Phút</div>
+</div>
+<span class="countdown-sep" style="color: rgb(179, 187, 214);">:</span>
+<div class="countdown-item">
+<div class="countdown-shape"><div class="countdown-number" id="cd-sec" style="color: rgb(244, 246, 253);">14</div></div>
+<div class="countdown-label" style="color: rgb(179, 187, 214);">Giây</div>
+</div>
+</div></div>
+</div>
+<div class="ClientEditText loi-dem sr-hien" data-hieu-ung="len" id="TXT_DN_CAU"><p class="ladi-paragraph">Mỗi ngôi sao rơi là một ngày gần nhau hơn</p></div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan SEC-Timeline" data-tmx-ten="Lịch trình" id="SECTION_TIMELINE">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_TL_NHAN"><p class="ladi-headline">Timeline</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_TL_TIEUDE"><h2 class="ladi-headline">Lịch Trình Buổi Tiệc</h2></div>
+</div>
+<div class="sr-tl">
+<div class="edit_Timeline" id="TL_SR"><div class="ladi-html-code"><div class="wb-tl"><div class="wb-tl-row" style="animation-delay:0.00s"><div class="wb-tl-time">17:30</div><div class="wb-tl-col"><div class="wb-tl-dot" style="width:46px;height:46px;background:#DDE3F7;border-color:#DDE3F7;color:#1B2552"><svg fill="currentColor" height="22" viewBox="0 0 512 512" width="22" xmlns="http://www.w3.org/2000/svg"><path d="M322,185.1h-88.3c-2.8,0-5,2.2-5,5s2.2,5,5,5H322c2.8,0,5-2.2,5-5S324.7,185.1,322,185.1z"></path><path d="M162.5,195.1h41.2c2.8,0,5-2.2,5-5s-2.2-5-5-5h-41.2c-2.8,0-5,2.2-5,5S159.8,195.1,162.5,195.1z"></path><path d="M354.5,225.6c0-2.8-2.2-5-5-5h-187c-2.8,0-5,2.2-5,5s2.2,5,5,5h187C352.2,230.6,354.5,228.3,354.5,225.6z"></path><path d="M162.5,159.6h145.5c2.8,0,5-2.2,5-5s-2.2-5-5-5H162.5c-2.8,0-5,2.2-5,5S159.8,159.6,162.5,159.6z"></path><path d="M354.5,109.1V93.6c0-8.3-6.7-15-15-15h-167c-8.3,0-15,6.7-15,15v15.5c0,8.3,6.7,15,15,15h167C347.8,124.1,354.5,117.3,354.5,109.1z"></path><path d="M331.7,275.3c0-0.3-0.1-0.5-0.2-0.8c0-0.1,0-0.1-0.1-0.2c-0.1-0.3-0.2-0.5-0.3-0.8c0,0,0,0,0-0.1l-0.1-0.1c-0.2-0.3-0.3-0.5-0.5-0.7l-0.1-0.1c-0.2-0.2-0.4-0.4-0.6-0.6l-0.1-0.1c-0.2-0.1-0.3-0.3-0.5-0.4l-41.9-24.1c-8.7-5-19.7-3.5-26.7,3.5l-4.5,4.5l-4.5-4.5c-7.1-7.1-18.1-8.5-26.7-3.5l-41.2,23.7c-1.2,0.4-2.2,1.2-2.9,2.3c-1.3,2.4-0.5,5.5,1.9,6.8c24.7,24.5,48.7,36.4,73.3,36.4c24.9,0,49.1-12.2,74.1-37.2c0.1-0.1,0.3-0.3,0.4-0.4l0.1-0.1c0.2-0.2,0.3-0.4,0.4-0.7l0.1-0.1c0.1-0.2,0.2-0.5,0.3-0.8c0-0.1,0-0.1,0-0.2c0.1-0.3,0.1-0.5,0.2-0.8C331.7,275.5,331.7,275.4,331.7,275.3z M209.6,290c4.5,0.4,8.8,0,13.1-1.2l13.4,5.4c6.3,2.5,13.1,3.8,19.9,3.8c6.8,0,13.6-1.3,19.9-3.8l13.4-5.4c3.2,0.9,6.5,1.3,9.8,1.3c1.2,0,2.4-0.1,3.6-0.2C271.3,312.3,241,312.3,209.6,290z M238.4,284.4c11.6-2.3,23.6-2.3,35.2,0l-1.4,0.6c-10.3,4.1-22.1,4.1-32.4,0L238.4,284.4z M289.5,278.4c-21.6-7.7-45.4-7.7-66.9,0c-8.3,3-15.8,2.3-26.7-2.6l34-19.6c4.8-2.7,10.8-1.9,14.7,1.9l8,8c2,2,5.1,2,7.1,0l8-8c3.9-3.9,9.9-4.7,14.7-1.9l33.9,19.5C305.4,280.7,297.8,281.4,289.5,278.4z"></path><path d="M452.1,225.7c-2.8-3.2-6.8-5.1-11.2-5.1h-56.3v-14.7c2-0.7,4-1.9,5.6-3.5l27-27c5.7-5.7,8.9-13.6,8.8-21.6c-0.1-7.9-3.2-15.3-8.8-20.7c-10.2-9.9-26-11-37.5-2.7c-11.5-8.3-27.3-7.2-37.5,2.7c-5.6,5.4-8.8,12.8-8.8,20.7c-0.1,8,3.1,15.9,8.8,21.6l27,27c1.6,1.6,3.6,2.8,5.6,3.5v104.5l-55.4,67.2l-55.3-33.8c-4.8-3-10.8-3-15.7,0l-55.3,33.8L71.8,230.6h55.7v51.8c0,2.8,2.2,5,5,5s5-2.2,5-5V58.1c0-2.8,2.2-5,5-5h227c2.8,0,5,2.2,5,5v53.1c0,2.8,2.2,5,5,5s5-2.2,5-5V58.1c0-8.3-6.7-15-15-15h-227c-8.3,0-15,6.7-15,15v162.5H71.2c-4.4,0-8.4,1.9-11.2,5l-0.1,0.1c-2.3,2.6-3.7,6.1-3.7,9.9v218.3c0,4.7,2.2,9,5.7,11.7l0.2,0.1c2.5,2,5.7,3.1,9.1,3.1h369.6c3.4,0,6.6-1.2,9.1-3.1l0.3-0.3l0.2-0.1l0.2-0.2c3.2-2.8,5.2-6.8,5.2-11.3V235.6C455.8,231.8,454.4,228.3,452.1,225.7z M384.5,230.6h55.7l-55.7,67.6V230.6z M66.2,399h50.3c2.8,0,5-2.2,5-5s-2.2-5-5-5H66.2v-25.5h38c2.8,0,5-2.2,5-5c0-2.8-2.2-5-5-5h-38v-25.5h25.7c2.8,0,5-2.2,5-5s-2.2-5-5-5H66.2v-78.6l118.1,143.3l-118,72.2c-0.1-0.3-0.1-0.7-0.1-1V399z M445.8,453.9c0,0.3,0,0.7-0.1,1l-118-72.2l118.1-143.3V453.9z"></path></svg></div><div class="wb-tl-line" style="background:#B3BBD6"></div></div><div class="wb-tl-lbl">Đón khách</div></div><div class="wb-tl-row" style="animation-delay:0.15s"><div class="wb-tl-time">18:00</div><div class="wb-tl-col"><div class="wb-tl-dot" style="width:46px;height:46px;background:#DDE3F7;border-color:#DDE3F7;color:#1B2552"><svg fill="currentColor" height="22" viewBox="0 0 512 512" width="22" xmlns="http://www.w3.org/2000/svg"><g><path d="M354.079,186.547c-37.031,0-71.12,12.818-98.079,34.241c-26.959-21.424-61.048-34.241-98.079-34.241C70.842,186.547,0,257.389,0,344.467s70.842,157.921,157.921,157.921c37.031,0,71.12-12.818,98.079-34.241c26.959,21.424,61.048,34.241,98.079,34.241c87.078,0,157.921-70.843,157.921-157.921S441.158,186.547,354.079,186.547zM157.922,468.996c-68.667,0-124.531-55.864-124.531-124.529c0-68.665,55.864-124.528,124.53-124.528c27.719,0,53.349,9.108,74.064,24.482c-22.377,27.258-35.826,62.11-35.826,100.046c0,37.937,13.45,72.789,35.827,100.047C211.272,459.888,185.641,468.996,157.922,468.996zM229.55,344.467c0-28.883,9.886-55.5,26.45-76.648c16.563,21.148,26.45,47.764,26.45,76.648s-9.887,55.5-26.45,76.648C239.437,399.967,229.55,373.349,229.55,344.467zM354.079,468.996c-27.719,0-53.35-9.108-74.064-24.482c22.377-27.258,35.827-62.11,35.827-100.047c0-37.936-13.449-72.789-35.826-100.046c20.714-15.375,46.345-24.483,74.064-24.483c68.665,0,124.53,55.864,124.53,124.528C478.609,413.133,422.745,468.996,354.079,468.996z"></path></g><g><path d="M292.897,9.612c-14.68,0-27.855,6.414-36.897,16.584c-9.042-10.171-22.217-16.584-36.897-16.584c-27.263,0-49.363,22.102-49.363,49.365c0,30.645,36.965,60.627,56.195,75.501C238.386,144.109,256,155.541,256,155.541s17.614-11.432,30.066-21.063c19.23-14.874,56.195-44.856,56.195-75.501C342.261,31.713,320.16,9.612,292.897,9.612z"></path></g></svg></div><div class="wb-tl-line" style="background:#B3BBD6"></div></div><div class="wb-tl-lbl">Cử hành hôn lễ</div></div><div class="wb-tl-row" style="animation-delay:0.30s"><div class="wb-tl-time">18:30</div><div class="wb-tl-col"><div class="wb-tl-dot" style="width:46px;height:46px;background:#DDE3F7;border-color:#DDE3F7;color:#1B2552"><svg fill="currentColor" height="22" viewBox="0 0 354.662 354.662" width="22" xmlns="http://www.w3.org/2000/svg"><path d="M349.805,45.295c-2.924-1.098-6.221-0.273-8.279,2.074c-1.133,1.289-27.742,32.117-29.613,77.371c-1.188,28.682-1.164,46.834,9.152,57.029c4.523,4.473,10.537,6.934,18.598,7.543v113.035c0,4.143,3.357,7.5,7.5,7.5c4.142,0,7.5-3.357,7.5-7.5V181.935V52.314C354.662,49.191,352.729,46.396,349.805,45.295zM339.662,174.246c-3.695-0.424-6.355-1.467-8.055-3.145c-5.875-5.809-5.635-23.377-4.709-45.742c0.791-19.137,6.758-35.553,12.764-47.471V174.246z"></path><path d="M180.502,58.058c-65.766,0-119.271,53.506-119.271,119.275c0,65.764,53.506,119.27,119.271,119.27c65.768,0,119.272-53.506,119.272-119.27C299.774,111.564,246.27,58.058,180.502,58.058zM180.502,281.603c-57.494,0-104.271-46.777-104.271-104.27c0-57.498,46.777-104.275,104.271-104.275c57.496,0,104.272,46.777,104.272,104.275C284.774,234.826,237.998,281.603,180.502,281.603z"></path><path d="M180.502,92.883c-46.563,0-84.445,37.883-84.445,84.447s37.883,84.447,84.445,84.447s84.445-37.883,84.445-84.447S227.065,92.883,180.502,92.883zM180.502,246.777c-38.293,0-69.445-31.154-69.445-69.447s31.152-69.447,69.445-69.447s69.445,31.154,69.445,69.447S218.795,246.777,180.502,246.777z"></path><path d="M52.111,46.679c-4.143,0-7.5,3.357-7.5,7.5v35.482h-7.307V54.179c0-4.143-3.357-7.5-7.5-7.5c-4.142,0-7.5,3.357-7.5,7.5v35.482H15V54.179c0-4.143-3.357-7.5-7.5-7.5c-4.142,0-7.5,3.357-7.5,7.5v42.982c0,26.16,9.182,46.871,22.305,52.615v150.705c0,4.143,3.358,7.5,7.5,7.5c4.143,0,7.5-3.357,7.5-7.5V149.777c13.125-5.744,22.307-26.455,22.307-52.615V54.179C59.611,50.037,56.254,46.679,52.111,46.679zM29.805,136.375c-5.244,0-12.877-12.381-14.496-31.713h28.992C42.682,123.994,35.049,136.375,29.805,136.375z"></path></svg></div><div class="wb-tl-line" style="background:#B3BBD6"></div></div><div class="wb-tl-lbl">Khai tiệc</div></div><div class="wb-tl-row" style="animation-delay:0.45s"><div class="wb-tl-time">20:00</div><div class="wb-tl-col"><div class="wb-tl-dot" style="width:46px;height:46px;background:#DDE3F7;border-color:#DDE3F7;color:#1B2552"><svg fill="currentColor" height="22" viewBox="0 0 233.978 233.978" width="22" xmlns="http://www.w3.org/2000/svg"><path d="M185.489,90.978v-28h-9.134c7.751-6.556,12.686-16.343,12.686-27.267C189.041,16.02,173.021,0,153.33,0c-14.637,0-27.24,8.855-32.748,21.487C115.073,8.855,102.471,0,87.833,0C68.142,0,52.123,16.02,52.123,35.711c0,10.923,4.935,20.711,12.686,27.267h-11.32v23.494l-27-4.623v61.912l27-4.623v22.84h42.467l-32.547,72h22.286l22.794-51.161v51.161h21v-55.585l25.461,55.585h22.286l-32.548-72h40.801v-26h22v-45H185.489zM120.581,49.935c2.209,5.065,5.558,9.52,9.723,13.042h-19.445C115.024,59.455,118.373,55,120.581,49.935zM156.037,120.263c-5.73,9.733-35.742,29.223-35.742,29.223s-30.124-19.574-35.816-29.223c-2.85-4.831-4.871-10.163-4.536-17.169c0.594-12.404,9.673-22.648,20.792-22.648c11.431,0,19.524,9.104,19.524,9.104s8.583-9.104,19.523-9.104c11.119,0,20.197,10.244,20.792,22.648C160.909,110.101,158.893,115.411,156.037,120.263z"></path></svg></div></div><div class="wb-tl-lbl">Giao lưu &amp; chụp ảnh</div></div></div></div></div>
+</div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan sr-bd SEC-display" data-tmx-ten="Bản đồ" id="SECTION_BANDO">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_BD_NHAN"><p class="ladi-headline">Bản Đồ</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_BD_TIEUDE"><h2 class="ladi-headline">Đường Tới Hôn Lễ</h2></div>
+</div>
+<div class="sr-khung-bd sr-the kieu-cong sr-hien" data-hieu-ung="len" data-wb-khoi="map" data-wb-nhieu-map="3" id="srKhungBd">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div class="cua-bd" id="srCuaBd">
+<div aria-hidden="true" class="khe"></div>
+<div aria-hidden="true" class="canh trai"><i class="hoa-van"></i><i class="tay"></i><i class="mep"></i></div>
+<div aria-hidden="true" class="canh phai"><i class="hoa-van"></i><i class="tay"></i><i class="mep"></i></div>
+<div aria-hidden="true" class="khoa"><svg><use href="#sr-sao"></use></svg></div>
+<div aria-hidden="true" class="bung"><i style="--g:0deg;--r:120px;--t:0.0s"></i><i style="--g:20deg;--r:90px;--t:0.05s"></i><i style="--g:45deg;--r:140px;--t:0.1s"></i><i style="--g:70deg;--r:100px;--t:0.02s"></i><i style="--g:95deg;--r:130px;--t:0.08s"></i><i style="--g:120deg;--r:85px;--t:0.12s"></i><i style="--g:150deg;--r:125px;--t:0.04s"></i><i style="--g:175deg;--r:95px;--t:0.1s"></i><i style="--g:200deg;--r:135px;--t:0.06s"></i><i style="--g:225deg;--r:100px;--t:0.0s"></i><i style="--g:250deg;--r:120px;--t:0.09s"></i><i style="--g:275deg;--r:90px;--t:0.03s"></i><i style="--g:300deg;--r:140px;--t:0.11s"></i><i style="--g:325deg;--r:105px;--t:0.07s"></i><i style="--g:345deg;--r:125px;--t:0.02s"></i><i style="--g:10deg;--r:160px;--t:0.14s"></i><i style="--g:160deg;--r:165px;--t:0.13s"></i><i style="--g:190deg;--r:70px;--t:0.15s"></i><i style="--g:340deg;--r:75px;--t:0.16s"></i><i style="--g:110deg;--r:160px;--t:0.1s"></i></div>
+<div aria-hidden="true" class="loe"></div>
+<button class="nut-mo-bd" type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span>Mở bản đồ</span></button>
+</div>
+<div class="edit_googleMap" id="MAP_SR"><div class="ladi-html-code"><iframe allowfullscreen="" height="450" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Trung%20t%C3%A2m%20Ti%E1%BB%87c%20c%C6%B0%E1%BB%9Bi%20Ng%C3%A2n%20H%C3%A0%2C%20S%E1%BB%91%2088%20Tr%E1%BA%A7n%20Duy%20H%C6%B0ng%2C%20C%E1%BA%A7u%20Gi%E1%BA%A5y%2C%20H%C3%A0%20N%E1%BB%99i&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed" style="border:0;" title="Bản đồ nơi tổ chức" width="600"></iframe></div></div>
+</div>
+<div class="ClientEditText dia-chi-bd sr-hien" data-hieu-ung="len" id="TXT_BD_DIACHI"><p class="ladi-paragraph">Trung tâm Tiệc cưới Ngân Hà<br/>Số 88 Trần Duy Hưng, Cầu Giấy, Hà Nội</p></div>
+<div class="sr-bd-them" data-wb-map-cho=""></div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan sr-dc SEC-display" data-tmx-ten="Dress code" data-wb-khoi="dresscode" id="SECTION_TRANGPHUC">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_DC_NHAN"><p class="ladi-headline">Dress Code</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_DC_TIEUDE"><h2 class="ladi-headline">Sắc Màu Trang Phục</h2></div>
+</div>
+<div class="ClientEditText sr-mo-ta sr-hien" data-hieu-ung="len" id="TXT_DC_MOTA"><p class="ladi-paragraph">Mời Quý khách khoác lên mình sắc màu<br/>của những vì sao băng dưới đây</p></div>
+<div class="sr-dc-cho sr-hien" data-hieu-ung="len">
+<div class="edit_dressCode" data-dc-default-h="114" id="DC_SR"><div class="ladi-html-code" style="animation: auto ease 0s 1 normal none running none !important; transform: none !important; visibility: visible !important; opacity: 1 !important; display: block !important; width: 100% !important; height: 100% !important;"><div class="dc-render-wrap" style="font-family:inherit;box-sizing:border-box;--dc-sz:52px;--dc-sz-m:52px;--dc-fs:12px;--dc-fs-m:12px;"><div class="sr-dc-ds" style="--dc-gap:16px"><div class="sr-dc-o dc-swatch-wrap"><div class="sr-dc-sao" style="--c:#2A3A86"><div class="duong"><i class="vet mo" style="animation-delay:0.0s"></i><i class="vet" style="animation-delay:0.0s"></i><i class="hat" style="animation-delay:0.0s"></i></div><i class="lap" style="animation-delay:0.0s"><svg viewBox="0 0 20 20"><use href="#sr-sao"></use></svg></i><i class="dau"></i></div><span class="sr-dc-ten dc-fs-el" style="--tc:#E6EAF7;color:#E6EAF7">Xanh Đêm</span></div><div class="sr-dc-o dc-swatch-wrap"><div class="sr-dc-sao" style="--c:#D6DCEF"><div class="duong"><i class="vet mo" style="animation-delay:-1.1s"></i><i class="vet" style="animation-delay:-1.1s"></i><i class="hat" style="animation-delay:-0.7s"></i></div><i class="lap" style="animation-delay:-1.1s"><svg viewBox="0 0 20 20"><use href="#sr-sao"></use></svg></i><i class="dau"></i></div><span class="sr-dc-ten dc-fs-el" style="--tc:#E6EAF7;color:#E6EAF7">Bạc Trăng</span></div><div class="sr-dc-o dc-swatch-wrap"><div class="sr-dc-sao" style="--c:#8E7CC3"><div class="duong"><i class="vet mo" style="animation-delay:-2.2s"></i><i class="vet" style="animation-delay:-2.2s"></i><i class="hat" style="animation-delay:-1.4s"></i></div><i class="lap" style="animation-delay:-2.2s"><svg viewBox="0 0 20 20"><use href="#sr-sao"></use></svg></i><i class="dau"></i></div><span class="sr-dc-ten dc-fs-el" style="--tc:#E6EAF7;color:#E6EAF7">Tím Ngân Hà</span></div><div class="sr-dc-o dc-swatch-wrap"><div class="sr-dc-sao" style="--c:#E8C9A0"><div class="duong"><i class="vet mo" style="animation-delay:-3.3s"></i><i class="vet" style="animation-delay:-3.3s"></i><i class="hat" style="animation-delay:-2.1s"></i></div><i class="lap" style="animation-delay:-3.3s"><svg viewBox="0 0 20 20"><use href="#sr-sao"></use></svg></i><i class="dau"></i></div><span class="sr-dc-ten dc-fs-el" style="--tc:#E6EAF7;color:#E6EAF7">Vàng Sâm Panh</span></div></div></div></div></div>
+</div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan SEC-Album" data-tmx-ten="Album ảnh" id="SECTION_ALBUM">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_AB_NHAN"><p class="ladi-headline">Album</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_AB_TIEUDE"><h2 class="ladi-headline">Khoảnh Khắc</h2></div>
+</div>
+<div class="tmx-album-cho sr-hien" data-hieu-ung="len">
+<div class="edit_galleryV2" id="ALBUM_SR"><div class="ladi-html-code"></div></div>
+</div>
+<div class="ClientEditText sr-album-cau sr-hien" data-hieu-ung="len" id="TXT_AB_CAU"><p class="ladi-paragraph">Mỗi khoảnh khắc bên nhau đều lấp lánh như sao trời</p></div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan SEC-Signature SEC-VIP" data-tmx-ten="Ký tên" id="SECTION_KYTEN">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_KT_NHAN"><p class="ladi-headline">Signature</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_KT_TIEUDE"><h2 class="ladi-headline">Ký Tên Chúc Phúc</h2></div>
+</div>
+<div class="ClientEditText sr-mo-ta sr-hien" data-hieu-ung="len" id="TXT_KT_MOTA"><p class="ladi-paragraph">Để lại chữ ký của bạn và cùng chúng mình<br/>lưu giữ kỷ niệm hạnh phúc này nhé!</p></div>
+<div class="sr-khung-ky sr-hien" data-hieu-ung="len">
+<div class="nen-ky"><div class="ClientEditImage tmx-anh-trong tmx-bo-qua" id="IMG_KY"><div class="ladi-image"><div class="ladi-image-background"></div></div></div></div>
+<div class="edit_signature" id="SIG_SR">
+<div class="ladi-html-code">
+<div id="wb-sig-root">
+<div id="wb-sig-display">
+<div id="wb-sig-display-inner"></div>
+</div>
+<div id="wb-sig-spacer"></div>
+<div id="wb-sig-btn-row"><button class="wb-sig-btn" id="wb-sig-open-btn">✎ Ký tên của bạn</button></div>
+<div id="wb-sig-pos-btns"><button class="wb-sig-btn" id="wb-sig-btn-back">← Ký lại</button><button class="wb-sig-btn" id="wb-sig-btn-save">💾 Lưu chữ ký</button></div>
+<div id="wb-sig-pad">
+<div class="wb-sig-pad-inner">
+<div class="wb-sig-pad-title">✎ Ký tên của bạn</div>
+<canvas height="180" id="wb-sig-canvas"></canvas>
+<div class="wb-sig-controls">
+<button class="wb-sig-btn" id="wb-sig-btn-clear">🗑 Xóa</button>
+<button class="wb-sig-btn" id="wb-sig-btn-pos">📍 Chỉnh vị trí</button>
+<button class="wb-sig-btn" id="wb-sig-btn-cancel">✕ Hủy</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan SEC-RSVP SEC-VIP" data-tmx-ten="Xác nhận tham dự" id="SECTION_XACNHAN">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_XN_NHAN"><p class="ladi-headline">RSVP</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_XN_TIEUDE"><h2 class="ladi-headline">Xác Nhận Tham Dự</h2></div>
+</div>
+<div class="sr-hien" data-hieu-ung="phong"><div class="ClientEditImage tmx-anh-trong tmx-bo-qua sr-anh-xn" id="IMG_XN"><div class="ladi-image"><div class="ladi-image-background"></div></div></div></div>
+<div class="ClientEditText sr-mo-ta sr-hien" data-hieu-ung="len" id="TXT_XN_MOTA"><p class="ladi-paragraph">Hãy cho chúng mình biết bạn có thể tới chung vui<br/>để gia đình chuẩn bị chu đáo hơn nhé!</p></div>
+<div class="sr-khung-form sr-the kieu-sao-vien sr-hien" data-hieu-ung="len">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div class="edit_RPSV" id="RSVP_SR">
+<div class="ladi-html-code"><script class="wb-form-config" type="application/json">{"bgColor": "#FFFFFF00", "textColor": "#F4F6FD", "labelColor": "#D6DCEF", "inputBg": "#121A3A", "borderColor": "#8C97C4", "borderWidth": 1, "btnBg": "#E8ECF8", "btnText": "#0B0F1F", "borderRadius": 12, "optBrideColor": "#E8ECF8", "optGroomColor": "#E8ECF8", "optAttendColor": "#E8ECF8", "optDeclineColor": "#E8ECF8", "successTitle": "Đã nhận lời hẹn", "successDesc": "Cảm ơn Quý khách đã xác nhận.<br>Hẹn gặp nhau dưới màn sao ngày vui!", "successBtnLabel": "Hẹn gặp bạn ✦"}</script><div class="wb-rsvp-form">
+<div class="wb-form-field">
+<label class="wb-form-label">Tên khách mời</label>
+<input class="wb-form-input" name="name" placeholder="Nhập tên của bạn" type="text" value=""/>
+</div>
+<div class="wb-form-field">
+<label class="wb-form-label">Bạn là khách của ai?</label>
+<div class="wb-opt-group" data-name="guestOf">
+<label class="wb-opt-label" data-val="bride">Cô Dâu</label>
+<label class="wb-opt-label" data-val="groom">Chú Rể</label>
+</div>
+</div>
+<div class="wb-form-field">
+<label class="wb-form-label">Xác nhận tham dự</label>
+<div class="wb-opt-group" data-name="attendance">
+<label class="wb-opt-label" data-val="yes">Sẽ tham dự</label>
+<label class="wb-opt-label" data-val="no">Tiếc quá</label>
+</div>
+</div>
+<div class="wb-form-field wb-guest-count-field" style="display:none">
+<label class="wb-form-label">Số lượng khách tham dự</label>
+<div class="wb-counter">
+<button class="wb-counter-btn wb-dec" type="button">−</button>
+<input class="wb-counter-val" readonly="" type="text" value="1"/>
+<button class="wb-counter-btn wb-inc" type="button">+</button>
+</div>
+</div>
+<button class="wb-submit-btn" type="button">Xác Nhận</button>
+<div class="wb-feedback"><span class="wb-privacy-note">Thông tin được lưu cho chủ thiệp · <a href="https://builder.27biggroup.com/policy/privacy.php#khach-moi" rel="noopener" target="_blank">Bảo mật</a></span></div>
+</div></div>
+</div>
+</div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan SEC-Message SEC-VIP" data-tmx-ten="Lời chúc" id="SECTION_LOICHUC">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_LC_NHAN"><p class="ladi-headline">Guest Book</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_LC_TIEUDE"><h2 class="ladi-headline">Gửi Lời Chúc</h2></div>
+</div>
+<div class="sr-khung-form sr-the kieu-trang sr-hien" data-hieu-ung="len">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<i aria-hidden="true" class="trang-khuyet"></i>
+<div class="edit_sendMessage" id="MSG_SR">
+<div class="ladi-html-code"><script class="wb-form-config" type="application/json">{"bgColor": "#FFFFFF00", "textColor": "#F4F6FD", "labelColor": "#D6DCEF", "inputBg": "#121A3A", "borderColor": "#8C97C4", "borderWidth": 1, "btnBg": "#E8ECF8", "btnText": "#0B0F1F", "borderRadius": 12, "optAllColor": "#E8ECF8", "optPrivateColor": "#E8ECF8", "successTitle": "Lời chúc đã gửi", "successDesc": "Như một vì sao băng, lời chúc của bạn<br>đã bay tới cô dâu, chú rể.", "successBtnLabel": "Cảm ơn bạn ✦"}</script><div class="wb-msg-form">
+<div class="wb-form-field">
+<label class="wb-form-label">Tên của bạn</label>
+<input class="wb-form-input" name="name" placeholder="Nhập tên của bạn" type="text"/>
+</div>
+<div class="wb-form-field">
+<label class="wb-form-label">Ai sẽ thấy lời nhắn này?</label>
+<div class="wb-opt-group" data-name="visibility">
+<label class="wb-opt-label active" data-val="all">Tất cả mọi người</label>
+<label class="wb-opt-label" data-val="private">Chỉ cô dâu, chú rể</label>
+</div>
+</div>
+<div class="wb-form-field">
+<label class="wb-form-label">Lời nhắn của bạn</label>
+<textarea class="wb-form-textarea" maxlength="1500" name="message" placeholder="Viết lời chúc của bạn..."></textarea>
+<div class="wb-char-count"><span class="wb-char-num">0</span>/1500</div>
+</div>
+<button class="wb-submit-btn" type="button">Gửi lời chúc</button>
+<div class="wb-feedback"><span class="wb-privacy-note">Thông tin được lưu cho chủ thiệp · <a href="https://builder.27biggroup.com/policy/privacy.php#khach-moi" rel="noopener" target="_blank">Bảo mật</a></span></div>
+</div></div>
+</div>
+<div class="ClientEditText sr-ds-loi-chuc sr-ten" id="TXT_LC_DS"><p class="ladi-headline">Lời chúc từ mọi người</p></div>
+<div id="MessageBox">
+<div id="MessageBox-placeholder">Hãy là người đầu tiên gửi lời chúc<br/>tới cô dâu, chú rể</div>
+</div>
+</div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan SEC-QR" data-tmx-ten="Mừng cưới (QR)" id="SECTION_QR">
+<div class="ladi-section-background"></div>
+<div class="sr-dau-muc">
+<div class="sr-kicker sr-hien" data-hieu-ung="len"><i class="sr-orn"></i><div class="ClientEditText sr-nhan" id="TXT_QR_NHAN"><p class="ladi-headline">Mừng Cưới</p></div><i class="sr-orn"></i></div>
+<div class="ClientEditText sr-tieu-de sr-hien" data-hieu-ung="len" id="TXT_QR_TIEUDE"><h2 class="ladi-headline">Hộp Mừng Cưới</h2></div>
+</div>
+<div class="ClientEditText sr-mo-ta sr-hien" data-hieu-ung="len" id="TXT_QR_MOTA"><p class="ladi-paragraph">Cảm ơn tấm lòng của bạn dành cho chúng mình</p></div>
+<div class="sr-qua-vung" id="srQuaVung">
+<div class="sr-hop-lop" id="srHopLop">
+<div aria-label="Mở hộp mừng cưới" class="sr-hop-qua sr-hien" data-hieu-ung="phong" id="srHopQua" role="button" tabindex="0">
+<span aria-hidden="true" class="hq-hao"></span>
+<span aria-hidden="true" class="hq-cot"></span>
+<span aria-hidden="true" class="hq-quy"><i></i><i></i><i></i></span>
+<span aria-hidden="true" class="hq-noi">
+<span class="hq-than"><i class="bong"></i></span>
+<span class="hq-nap"><i class="no trai"></i><i class="no phai"></i><i class="nut"></i></span>
+</span>
+<span aria-hidden="true" class="hq-tia"><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i><i><svg><use href="#sr-sao"></use></svg></i></span>
+</div>
+<div class="sr-goi-y-hop sr-hien" data-hieu-ung="len">Chạm để mở hộp mừng cưới</div>
+</div>
+<div class="sr-qr" id="srQr">
+<div class="sr-the-qr sr-the kieu-bao-thu tmx-qr">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div class="ClientEditText vai-qr tmx-vai-qr" id="TXT_QR1_VAI"><p class="ladi-headline">Chú Rể</p></div>
+<div class="ClientEditImage tmx-anh-trong anh-qr" id="IMG_QR1"><div class="ladi-image"><div class="ladi-image-background"></div></div></div>
+<div class="ClientEditText tk tmx-chu-tk" id="TXT_QR1_TK"><p class="ladi-paragraph">Vietcombank<br/>0123 456 789<br/>NGUYEN MINH TUAN</p></div>
+</div>
+<div class="sr-the-qr sr-the kieu-bao-thu tmx-qr">
+<svg aria-hidden="true" class="sr-goc tl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc tr"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc bl"><use href="#sr-goc"></use></svg><svg aria-hidden="true" class="sr-goc br"><use href="#sr-goc"></use></svg><span aria-hidden="true" class="sr-the-tt"><svg class="chom c1"><use href="#sr-chom-sao"></use></svg><svg class="chom c2"><use href="#sr-chom-sao"></use></svg><i class="huy"><svg><use href="#sr-sao"></use></svg></i></span>
+<div class="ClientEditText vai-qr tmx-vai-qr" id="TXT_QR2_VAI"><p class="ladi-headline">Cô Dâu</p></div>
+<div class="ClientEditImage tmx-anh-trong anh-qr" id="IMG_QR2"><div class="ladi-image"><div class="ladi-image-background"></div></div></div>
+<div class="ClientEditText tk tmx-chu-tk" id="TXT_QR2_TK"><p class="ladi-paragraph">Techcombank<br/>1903 5555 8888<br/>TRAN THU HA</p></div>
+</div>
+</div>
+<div class="sr-qr-goi-y">Chạm vào mã QR để phóng to</div>
+</div>
+</section>
+<div aria-hidden="true" class="sr-vach"></div>
+<section class="sr-phan sr-ket SEC-End" data-tmx-ten="Lời cảm ơn" id="SECTION_KET">
+<div class="ladi-section-background"></div>
+<div class="sr-quy-dao bau-duc sr-hien" data-hieu-ung="phong">
+<span aria-hidden="true" class="hao-quang"></span><span aria-hidden="true" class="sao-quay"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="sao-quay s2"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="lap-lanh l1"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="lap-lanh l2"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="lap-lanh l3"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="lap-lanh l4"><svg><use href="#sr-sao"></use></svg></span><span aria-hidden="true" class="lap-lanh l5"><svg><use href="#sr-sao"></use></svg></span>
+<div class="ClientEditImage tmx-anh-trong tmx-bo-qua anh-tron" id="IMG_KET"><div class="ladi-image"><div class="ladi-image-background"></div></div></div>
+<span aria-hidden="true" class="vet-sang"></span>
+</div>
+<div class="ClientEditText cam-on sr-ten sr-hien" data-hieu-ung="len" id="TXT_KET_CAMON"><h2 class="ladi-headline">Thank You</h2></div>
+<div class="ClientEditText loi-ket sr-hien" data-hieu-ung="len" id="TXT_KET_LOI"><p class="ladi-paragraph">Sự hiện diện của Quý khách là niềm vinh hạnh cho gia đình chúng tôi.</p></div>
+<div class="ClientEditText sr-ky sr-hien" data-hieu-ung="len" id="TXT_KET_TEN"><p class="ladi-headline">Minh Tuấn &amp; Thu Hà</p></div>
+</section>
+</div>
+
+    <audio id="audio_music" style="display:none"></audio>
+
+    <script src="js/config.js"></script>
+    <script src="js/card-data.js"></script>
+    <script src="js/runtime/apply-data.js"></script>
+    <script src="js/runtime/local-api.js"></script>
+    <script src="js/vendor/sao-roi-effect.js"></script>
+    <script src="js/template.js"></script>
+    <script src="js/template-core.js"></script>
+    <script src="js/runtime/coverflow.js"></script>
+    <script src="js/runtime/page.js"></script>
+    <script src="js/vendor/kyTen.js"></script>
+    <script src="js/vendor/readSignature.js"></script>
+</body>
+</html>
