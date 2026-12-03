@@ -158,3 +158,11 @@ html.card-preview .ClientEditText, html.card-preview .ClientEditImage { cursor: 
 html.card-preview .ClientEditText:hover, html.card-preview .ClientEditImage:hover { outline: 1px dashed rgba(232,236,255,.55); outline-offset: 3px; }
 @keyframes cardFlash { 0%,100% { outline-color: rgba(255,214,120,0); } 30% { outline-color: rgba(255,214,120,1); } }
 html.card-preview .card-flash { outline: 2px solid rgba(255,214,120,1); outline-offset: 4px; animation: cardFlash 1.6s ease both; }
+/* 2 bản đồ: Nhà trai / Nhà gái */
+.sr-bd-tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:0 auto 32px;position:relative;z-index:3}
+.sr-bd-tab{font-family:inherit;font-size:15px;letter-spacing:.12em;text-transform:uppercase;padding:9px 22px;border-radius:999px;border:1px solid rgba(232,201,160,.55);background:rgba(10,14,40,.5);color:#E6E2F4;cursor:pointer;transition:background .25s,color .25s,box-shadow .25s,border-color .25s;-webkit-tap-highlight-color:transparent}
+.sr-bd-tab:hover{border-color:#E8C9A0}
+.sr-bd-tab.on{background:linear-gradient(135deg,#F1D9B5,#C9B3EA);color:#141A3A;border-color:transparent;box-shadow:0 0 18px rgba(232,201,160,.45)}
+.sr-bd-duong{display:table;margin:14px auto 0;padding:8px 20px;border-radius:999px;border:1px solid rgba(232,201,160,.55);color:#F1D9B5;text-decoration:none;font-size:14px;letter-spacing:.1em;text-transform:uppercase;background:rgba(10,14,40,.45);position:relative;z-index:3}
+.sr-bd-duong svg{width:16px;height:16px;vertical-align:-3px;margin-right:6px}
+.sr-bd-duong:hover{border-color:#F1D9B5}

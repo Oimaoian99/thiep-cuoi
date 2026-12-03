@@ -1,4 +1,4 @@
-/* Nội dung thiệp — file này do editor.html tạo ra. Có thể sửa bằng tay nếu cần. */
+/* Nội dung thiệp — file này do editor.html tạo ra (00:28:17 4/12/2026). */
 window.CARD_DATA = {
  "version": 1,
  "main": {
@@ -192,10 +192,10 @@ window.CARD_DATA = {
   "assets/images/album-10.webp"
  ],
  "music": {
-  "url": "assets/audio/wedding-song.mp3",
-  "name": "wedding-song.mp3",
-  "start": 39.09,
-  "end": 177.66
+  "url": "assets/audio/L-Th-ng-Nhau-B-S-a-Bay-OST---Mounter-x-Nguy-n-H-ng-Official-MV---Mounter.mp3",
+  "name": "Lỡ Thương Nhau (Bò Sữa Bay OST) - Mounter x Nguyễn Hùng  Official MV - Mounter.mp3",
+  "start": 0,
+  "end": null
  },
  "ceremonies": [
   1,

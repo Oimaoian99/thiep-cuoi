@@ -77,6 +77,62 @@
         if (fr) fr.src = 'https://maps.google.com/maps?q=' + encodeURIComponent(data.map.query) + '&t=&z=16&ie=UTF8&iwloc=&output=embed';
     }
 
+    /* ---- 2 bản đồ để khách chọn: Nhà trai / Nhà gái (data.mapTabs) ---- */
+    (function () {
+        var MT = data.mapTabs, old = $('srBdTabs'), oldGo = $('srBdDuong');
+        if (old) old.parentNode.removeChild(old);
+        if (oldGo) oldGo.parentNode.removeChild(oldGo);
+        if (!MT || !MT.on || !Array.isArray(MT.tabs)) return;
+        var URLRE = /https?:\/\/\S+/g;
+        // vị trí từ link dài Google Maps hoặc toạ độ dán thẳng (21.30, 105.52 / 21°18'06.4"N 105°31'26.2"E)
+        var pinOf = function (u) {
+            u = String(u || ''); try { u = decodeURIComponent(u); } catch (e) { }
+            var m = /!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/.exec(u); if (m) return m[1] + ',' + m[2];
+            m = /(\d+)°\s*(\d+)['′]\s*([\d.]+)["″]?\s*([NS])[\s,+]+(\d+)°\s*(\d+)['′]\s*([\d.]+)["″]?\s*([EW])/i.exec(u);
+            if (m) { var f = function (a, b, c, h) { var v = +a + b / 60 + c / 3600; return (/[SW]/i.test(h) ? -v : v).toFixed(6); }; return f(m[1], m[2], m[3], m[4]) + ',' + f(m[5], m[6], m[7], m[8]); }
+            m = /^\s*(-?\d{1,2}\.\d+)\s*,\s*(-?\d{1,3}\.\d+)\s*$/.exec(u); if (m) return m[1] + ',' + m[2];
+            m = /@(-?\d+\.\d+),(-?\d+\.\d+)/.exec(u); if (m) return m[1] + ',' + m[2];
+            return '';
+        };
+        var tabs = MT.tabs.map(function (t) {
+            t = t || {};
+            var addr = String(t.addr || '').replace(URLRE, '').trim(), oneLine = addr.replace(/\s+/g, ' ').trim();
+            var link = String(t.link || '').trim() || ((String(t.addr || '').match(URLRE) || [])[0] || '');
+            return { label: t.label, addr: addr, link: /^https?:/.test(link) ? link : '', query: String(t.pin || '').trim() || pinOf(link) || oneLine };
+        }).filter(function (t) { return PREVIEW || t.query; });   // xem trước: luôn hiện đủ nút để dễ sửa
+        var frame = document.querySelector('#MAP_SR iframe'), khung = $('srKhungBd'), diachi = $('TXT_BD_DIACHI');
+        if (!tabs.length || !frame || !khung) return;
+        var esc = function (s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\r?\n/g, '<br>'); };
+        var bar = document.createElement('div'), btns = [];
+        bar.id = 'srBdTabs'; bar.className = 'sr-bd-tabs'; bar.setAttribute('role', 'tablist');
+        var go = document.createElement('a');
+        go.id = 'srBdDuong'; go.className = 'sr-bd-duong'; go.target = '_blank'; go.rel = 'noopener';
+        go.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Chỉ đường</span>';
+        if (diachi && diachi.parentNode) diachi.parentNode.insertBefore(go, diachi.nextSibling);
+        var pick = function (i) {
+            var t = tabs[i];
+            if (t.query) frame.src = 'https://maps.google.com/maps?q=' + encodeURIComponent(t.query) + '&t=&z=16&ie=UTF8&iwloc=&output=embed';
+            setText('TXT_BD_DIACHI', t.query ? esc(t.addr || t.label || '') : '(Chưa điền địa chỉ ' + esc(t.label || '') + ')');
+            go.href = t.link || ('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(t.query));
+            go.style.display = t.query ? '' : 'none';
+            btns.forEach(function (b, k) { b.classList.toggle('on', k === i); b.setAttribute('aria-selected', k === i ? 'true' : 'false'); });
+        };
+        tabs.forEach(function (t, i) {
+            var b = document.createElement('button');
+            b.type = 'button'; b.className = 'sr-bd-tab'; b.setAttribute('role', 'tab');
+            b.textContent = String(t.label || '').trim() || ('Địa điểm ' + (i + 1));
+            b.addEventListener('click', function () { pick(i); });
+            btns.push(b); bar.appendChild(b);
+        });
+        if (tabs.length > 1) khung.parentNode.insertBefore(bar, khung);
+        // ?ben=trai / ?ben=gai (hoặc 1 / 2) mở sẵn bản đồ bên đó
+        var ben = (qs.get('ben') || '').toLowerCase(), idx = parseInt(MT.def, 10) || 0;
+        var find = function (word) { for (var k = 0; k < tabs.length; k++) if (String(tabs[k].label || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').indexOf(word) >= 0) return k; return -1; };
+        if (ben === 'trai' || ben === '1') idx = find('trai') >= 0 ? find('trai') : 0;
+        else if (ben === 'gai' || ben === '2') idx = find('gai') >= 0 ? find('gai') : 1;
+        pick(Math.min(Math.max(idx, 0), tabs.length - 1));
+    })();
+
     /* ---- timeline ---- */
     if (Array.isArray(data.timeline)) {
         var tl = document.querySelector('#TL_SR .wb-tl');
@@ -140,7 +196,7 @@
     // click a text or photo in the preview -> the editor jumps to its field
     document.addEventListener('click', function (e) {
         var el = e.target.closest('.ClientEditText, .ClientEditImage, .sr-phan');
-        if (!el || e.target.closest('.wb-rsvp-form, .wb-msg-form, #wb-sig-root, .nut-mo-bd, #srHopQua, .wb-cf-nut')) return;
+        if (!el || e.target.closest('.sr-bd-tabs, .sr-bd-duong, .wb-rsvp-form, .wb-msg-form, #wb-sig-root, .nut-mo-bd, #srHopQua, .wb-cf-nut')) return;
         tell({ type: 'select', id: el.id, section: (el.closest('.sr-phan') || {}).id });
     }, true);
 
