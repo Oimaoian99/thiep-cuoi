@@ -1,66 +1,66 @@
-/* Nội dung thiệp — file này do editor.html tạo ra (00:28:17 4/12/2026). */
+/* Nội dung thiệp — file này do editor.html tạo ra (00:42:11 4/12/2026). */
 window.CARD_DATA = {
  "version": 1,
  "main": {
-  "groom": "Minh Tuấn",
-  "bride": "Thu Hà",
+  "groom": "Hà An",
+  "bride": "Chu Thúy",
   "autoFill": true
  },
  "event": {
-  "date": "2026-12-20",
-  "time": "18:00"
+  "date": "2026-12-12",
+  "time": "10:00"
  },
  "guestDefault": "Quý Khách",
  "texts": {
   "TXT_CUA_NHAN": "Thiệp Mời Cưới",
-  "TXT_CUA_TEN1": "Minh Tuấn",
-  "TXT_CUA_TEN2": "Thu Hà",
-  "TXT_CUA_NGAY": "20 . 12 . 2026",
+  "TXT_CUA_TEN1": "Hà An",
+  "TXT_CUA_TEN2": "Chu Thúy",
+  "TXT_CUA_NGAY": "12 . 12 . 2026",
   "TXT_CUA_KINHGUI": "Kính mời",
   "TXT_CUA_KHACH": "Quý Khách",
   "TXT_DAU_NHAN": "Lễ Thành Hôn",
-  "TXT_DAU_TEN1": "Minh Tuấn",
-  "TXT_DAU_TEN2": "Thu Hà",
-  "TXT_DAU_NGAY": "20 . 12 . 2026",
-  "TXT_DAU_AM": "Nhằm ngày 12 tháng 11 năm Bính Ngọ",
+  "TXT_DAU_TEN1": "Hà An",
+  "TXT_DAU_TEN2": "Chu Thúy",
+  "TXT_DAU_NGAY": "12 . 12 . 2026",
+  "TXT_DAU_AM": "Nhằm ngày 4 tháng 11 năm Bính Ngọ",
   "TXT_DAU_CAU": "Giữa muôn vàn vì sao,<br>chúng ta đã tìm thấy nhau",
   "TXT_HH_NHAN": "Hai Họ",
   "TXT_HH_TIEUDE": "Hai Bên Gia Đình",
   "TXT_NT_NHAN": "Nhà Trai",
-  "TXT_NT_BOME": "Ông Nguyễn Văn Hùng<br>Bà Lê Thị Thu",
-  "TXT_NT_DC": "Đống Đa, Hà Nội",
+  "TXT_NT_BOME": "Bà Lê Thị Tân",
+  "TXT_NT_DC": "Thôn Nội, Vĩnh An, Phú Thọ",
   "TXT_NG_NHAN": "Nhà Gái",
-  "TXT_NG_BOME": "Ông Trần Quốc Bảo<br>Bà Phạm Thị Mai",
-  "TXT_NG_DC": "Ba Đình, Hà Nội",
+  "TXT_NG_BOME": "Ông Chu Văn Bảy<br>Bà Nguyễn Thị Hương",
+  "TXT_NG_DC": "Thôn Thái Hà, Tây Cốc, Phú Thọ",
   "TXT_HH_BAOTIN": "Trân trọng báo tin lễ thành hôn<br>của con chúng tôi",
   "TXT_CHURE_VAI": "Chú Rể",
-  "TXT_CHURE_TEN": "Minh Tuấn",
+  "TXT_CHURE_TEN": "Hà An",
   "TXT_CODAU_VAI": "Cô Dâu",
-  "TXT_CODAU_TEN": "Thu Hà",
+  "TXT_CODAU_TEN": "Chu Thúy",
   "TXT_MOI_NHAN": "Thư Mời",
   "TXT_MOI_TIEUDE": "Trân Trọng Kính Mời",
   "TXT_MOI_TT": "Kính mời",
   "TXT_MOI_KHACH": "Quý Khách",
   "TXT_MOI_TOIDU": "tới dự bữa tiệc chung vui<br>cùng gia đình chúng tôi",
   "TXT_MOI_VAOLUC": "Vào lúc",
-  "TXT_MOI_GIO": "18 giờ 00",
-  "TXT_MOI_THU": "Chủ Nhật",
-  "TXT_MOI_NGAY": "20",
+  "TXT_MOI_GIO": "10 giờ 00",
+  "TXT_MOI_THU": "Thứ Bảy",
+  "TXT_MOI_NGAY": "12",
   "TXT_MOI_THANG": "Tháng 12",
   "TXT_MOI_NAM": "2026",
-  "TXT_MOI_AMLICH": "(Nhằm ngày 12 tháng 11 năm Bính Ngọ)",
+  "TXT_MOI_AMLICH": "(Nhằm ngày 4 tháng 11 năm Bính Ngọ)",
   "TXT_MOI_TAI": "Tại",
-  "TXT_MOI_NOI": "Trung tâm Tiệc cưới",
-  "TXT_MOI_NOI2": "Ngân Hà",
-  "TXT_MOI_DIACHI": "Số 88 Trần Duy Hưng, Cầu Giấy, Hà Nội",
+  "TXT_MOI_NOI": "",
+  "TXT_MOI_NOI2": "Tư Gia Hai Nhà",
+  "TXT_MOI_DIACHI": "",
   "TXT_NL_NHAN": "Nghi Lễ",
   "TXT_NL_TIEUDE": "Lễ Gia Tiên",
   "TXT_NL1_TEN": "Lễ Vu Quy",
-  "TXT_NL1_GIO": "08:00 · Chủ Nhật 20.12.2026",
-  "TXT_NL1_NOI": "Tại tư gia nhà gái<br>Ba Đình, Hà Nội",
+  "TXT_NL1_GIO": "08:00 · Thứ Bảy 12.12.2026",
+  "TXT_NL1_NOI": "Tư gia nhà gái<br>Thôn Thái Hà, Tây Cốc, Phú Thọ",
   "TXT_NL2_TEN": "Lễ Thành Hôn",
-  "TXT_NL2_GIO": "10:00 · Chủ Nhật 20.12.2026",
-  "TXT_NL2_NOI": "Tại tư gia nhà trai<br>Đống Đa, Hà Nội",
+  "TXT_NL2_GIO": "10:30 · Thứ Bảy 12.12.2026",
+  "TXT_NL2_NOI": "Tại tư gia nhà trai<br>Thôn Nội, Vĩnh An, Phú Thọ",
   "TXT_NL3_TEN": "Tên nghi lễ",
   "TXT_NL3_GIO": "Giờ · Ngày",
   "TXT_NL3_NOI": "Địa điểm tổ chức",
@@ -83,7 +83,7 @@ window.CARD_DATA = {
   "TXT_TL_TIEUDE": "Lịch Trình Buổi Tiệc",
   "TXT_BD_NHAN": "Bản Đồ",
   "TXT_BD_TIEUDE": "Đường Tới Hôn Lễ",
-  "TXT_BD_DIACHI": "Trung tâm Tiệc cưới Ngân Hà<br>Số 88 Trần Duy Hưng, Cầu Giấy, Hà Nội",
+  "TXT_BD_DIACHI": "Tư Gia Hai Nhà<br>",
   "TXT_DC_NHAN": "Dress Code",
   "TXT_DC_TIEUDE": "Sắc Màu Trang Phục",
   "TXT_DC_MOTA": "Mời Quý khách khoác lên mình sắc màu<br>của những vì sao băng dưới đây",
@@ -103,12 +103,12 @@ window.CARD_DATA = {
   "TXT_QR_TIEUDE": "Hộp Mừng Cưới",
   "TXT_QR_MOTA": "Cảm ơn tấm lòng của bạn dành cho chúng mình",
   "TXT_QR1_VAI": "Chú Rể",
-  "TXT_QR1_TK": "Vietcombank<br>0123 456 789<br>NGUYEN MINH TUAN",
+  "TXT_QR1_TK": "Cake<br>0394490068<br>HA VAN AN",
   "TXT_QR2_VAI": "Cô Dâu",
-  "TXT_QR2_TK": "Techcombank<br>1903 5555 8888<br>TRAN THU HA",
+  "TXT_QR2_TK": "ACB<br>25643697<br>CHU THI THUY",
   "TXT_KET_CAMON": "Thank You",
   "TXT_KET_LOI": "Sự hiện diện của Quý khách là niềm vinh hạnh cho gia đình chúng tôi.",
-  "TXT_KET_TEN": "Minh Tuấn &amp; Thu Hà"
+  "TXT_KET_TEN": "Hà An &amp; Chu Thúy"
  },
  "images": {
   "IMG_DAU": {
@@ -177,6 +177,18 @@ window.CARD_DATA = {
     "offsetY": 0,
     "scale": 1.05
    }
+  },
+  "IMG_QR1": {
+   "url": "assets/uploads/qr1-12blniiq5r.webp",
+   "offsetX": 0,
+   "offsetY": 26,
+   "scale": 1.25
+  },
+  "IMG_QR2": {
+   "url": "assets/uploads/qr2-mut7tvn3b.webp",
+   "offsetX": 0,
+   "offsetY": -62,
+   "scale": 1.6
   }
  },
  "album": [
@@ -243,7 +255,7 @@ window.CARD_DATA = {
  ],
  "qrCount": 2,
  "map": {
-  "query": "Trung tâm Tiệc cưới Ngân Hà, Số 88 Trần Duy Hưng, Cầu Giấy, Hà Nội"
+  "query": "Tư Gia Hai Nhà"
  },
  "sectionOrder": [
   "SECTION_HAIHO",
@@ -261,5 +273,29 @@ window.CARD_DATA = {
   "SECTION_QR",
   "SECTION_KET"
  ],
- "hiddenSections": []
+ "hiddenSections": [
+  "SECTION_TRANGPHUC",
+  "SECTION_TIMELINE"
+ ],
+ "mapAuto": true,
+ "mapTabs": {
+  "on": true,
+  "def": 0,
+  "tabs": [
+   {
+    "label": "Nhà trai",
+    "query": "",
+    "addr": "",
+    "link": "21.301773, 105.523955",
+    "pin": ""
+   },
+   {
+    "label": "Nhà gái",
+    "query": "",
+    "addr": "",
+    "link": "21.653444, 105.128056",
+    "pin": ""
+   }
+  ]
+ }
 };
