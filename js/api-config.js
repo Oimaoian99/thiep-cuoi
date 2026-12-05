@@ -5,6 +5,6 @@
  *               (vd 'https://script.google.com/macros/s/AKfy.../exec')
  */
 window.WEDDING_API = {
-    signatures: '',
+    signatures: 'https://thiep-cuoi-api.haan9xct.workers.dev',
     sheet: 'https://script.google.com/macros/s/AKfycbzQRe-8_IOQF-8A3VqDfGPVmFwI2ihShLXLX-EnFKAfvb_WfcWkJwpSHE8JkQgimauW/exec'
 };

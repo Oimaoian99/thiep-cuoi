@@ -23,7 +23,7 @@
     }
     function write(k, v) {
         memStore[k] = v;
-        try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return true; }
+        try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; }
     }
     function readMessages() {
         if (hasSaved(KEY.msg)) return read(KEY.msg);
@@ -95,7 +95,7 @@
             return write(KEY.sig, sigs) ? json({ success: true, id: id }) : json({ success: false, error: 'Bộ nhớ trình duyệt đã đầy' });
         }
         if (/get_signatures\.php$/.test(path)) {
-            if (SIG) return realFetch(SIG + '/list').then(function (x) { return x.json(); }).then(function (j) { return json(Array.isArray(j) ? j : []); })
+            if (SIG) return realFetch(SIG + '/list?t=' + Date.now(), { cache: 'no-store' }).then(function (x) { return x.json(); }).then(function (j) { return json(Array.isArray(j) ? j : []); })
                 .catch(function () { return json([]); });
             return json(read(KEY.sig));
         }
