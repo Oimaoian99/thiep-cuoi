@@ -1,4 +1,4 @@
-/* Nội dung thiệp (Hà Nội Xưa / A11) — 13:19:23 5/12/2026. */
+/* Nội dung thiệp (Hà Nội Xưa / A11) — 17:34:10 5/12/2026. */
 window.CARD_DATA = {
  "version": 1,
  "template": "Weading-A11",
@@ -183,9 +183,9 @@ window.CARD_DATA = {
   },
   "IMG_CHURE": {
    "url": "assets/uploads/chure-18kkfd46x2f.webp",
-   "offsetX": 0,
-   "offsetY": 0,
-   "scale": 1,
+   "offsetX": 114,
+   "offsetY": 110,
+   "scale": 3,
    "desktop": {
     "offsetX": 222,
     "offsetY": 236,
@@ -194,9 +194,9 @@ window.CARD_DATA = {
   },
   "IMG_CODAU": {
    "url": "assets/uploads/codau-18kkfd46x2f.webp",
-   "offsetX": 0,
-   "offsetY": 0,
-   "scale": 1,
+   "offsetX": -110,
+   "offsetY": -9,
+   "scale": 3,
    "desktop": {
     "offsetX": -222,
     "offsetY": 0,
