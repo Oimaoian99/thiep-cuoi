@@ -1,4 +1,4 @@
-/* Nội dung thiệp (Hà Nội Xưa / A11) — 02:18:59 5/12/2026. */
+/* Nội dung thiệp (Hà Nội Xưa / A11) — 09:39:34 5/12/2026. */
 window.CARD_DATA = {
  "version": 1,
  "template": "Weading-A11",
@@ -73,7 +73,7 @@ window.CARD_DATA = {
   "TXT_NL_TIEUDE": "Chương Trình Hôn Lễ",
   "TXT_NL_RAP": "Rạp Hạnh Phúc",
   "TXT_NL_SUAT": "Suất chiếu đặc biệt · Chỉ một ngày duy nhất",
-  "TXT_NL1_GIO": "09:00 · Thứ Bảy 12.12.2026",
+  "TXT_NL1_GIO": "08:00 · Thứ Bảy 12.12.2026",
   "TXT_NL1_TEN": "Lễ Vu Quy",
   "TXT_NL1_NOI": "Tại tư gia nhà gái<br>Thôn Thái Hà, Tây Cốc, Phú Thọ",
   "TXT_NL2_GIO": "10:30 · Thứ Bảy 12.12.2026",

@@ -770,6 +770,9 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (playlist[0] && playlist[0].url && !playlist[0].url.startsWith('yt:')) {
             audioEl.preload = 'auto';
+            if (typeof playlist[0].volume === 'number') {
+                audioEl.volume = Math.max(0, Math.min(1, playlist[0].volume));
+            }
             if (!audioEl.getAttribute('src') && !audioEl.querySelector('source')) {
                 audioEl.src = playlist[0].url;
             }
@@ -827,6 +830,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 audioEl.load();
             }
             const start = track.startTime || 0;
+            const vol = typeof track.volume === 'number' ? Math.max(0, Math.min(1, track.volume)) : 1;
+            audioEl.volume = vol;
+            audioEl.muted = vol === 0;
             // Gọi play() đồng bộ ngay trong user gesture để trình duyệt không chặn autoplay
             // khi tệp nhạc đang tải metadata.
             if (!daSanSang || start <= 0) {

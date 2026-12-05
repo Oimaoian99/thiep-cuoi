@@ -75,7 +75,8 @@
         });
     }
     if (data.music && data.music.url) {
-        UD.musicPlaylist = [{ url: data.music.url, name: data.music.name || '', startTime: +data.music.start || 0, endTime: data.music.end ? +data.music.end : null }];
+        var vol = data.music.volume != null ? Math.max(0, Math.min(1, +data.music.volume / 100)) : 1;
+        UD.musicPlaylist = [{ url: data.music.url, name: data.music.name || '', startTime: +data.music.start || 0, endTime: data.music.end ? +data.music.end : null, volume: vol }];
     } else {
         UD.musicPlaylist = [];
     }
