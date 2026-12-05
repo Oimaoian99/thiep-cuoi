@@ -1,4 +1,4 @@
-/* Nội dung thiệp (Hà Nội Xưa / A11) — 13:16:31 5/12/2026. */
+/* Nội dung thiệp (Hà Nội Xưa / A11) — 13:19:23 5/12/2026. */
 window.CARD_DATA = {
  "version": 1,
  "template": "Weading-A11",
@@ -388,13 +388,13 @@ window.CARD_DATA = {
   "tabs": [
    {
     "label": "Nhà trai",
-    "time": "16:00",
+    "time": "10:00",
     "kind": "",
     "name": "Tư Gia Nhà Trai",
     "note": "",
     "addr": "Thôn Nội, Vĩnh An, Phú Thọ",
-    "date": "2026-12-11",
-    "lunar": "(Tức ngày 3 tháng 11 năm Bính Ngọ)"
+    "date": "2026-12-12",
+    "lunar": "(Tức ngày 4 tháng 11 năm Bính Ngọ)"
    },
    {
     "label": "Nhà gái",
