@@ -1,4 +1,4 @@
-/* Nội dung thiệp (Hà Nội Xưa / A11) — 12:07:58 5/12/2026. */
+/* Nội dung thiệp (Hà Nội Xưa / A11) — 13:03:44 5/12/2026. */
 window.CARD_DATA = {
  "version": 1,
  "template": "Weading-A11",
@@ -379,6 +379,32 @@ window.CARD_DATA = {
     "addr": "",
     "link": "21.653444, 105.128056",
     "pin": "21.653444,105.128056"
+   }
+  ]
+ },
+ "inviteTabs": {
+  "on": true,
+  "def": 0,
+  "tabs": [
+   {
+    "label": "Nhà trai",
+    "time": "16:00",
+    "kind": "",
+    "name": "Tư Gia Nhà Trai",
+    "note": "",
+    "addr": "Thôn Nội, Vĩnh An, Phú Thọ",
+    "date": "2026-12-11",
+    "lunar": "(Tức ngày 3 tháng 11 năm Bính Ngọ)"
+   },
+   {
+    "label": "Nhà gái",
+    "time": "16:00",
+    "kind": "",
+    "name": "Tư Gia Nhà Gái",
+    "note": "",
+    "addr": "Thôn Thái Hà, Tây Cốc, Phú Thọ",
+    "date": "2026-12-11",
+    "lunar": "(Tức ngày 3 tháng 11 năm Bính Ngọ)"
    }
   ]
  }
