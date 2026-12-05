@@ -1,4 +1,4 @@
-/* Nội dung thiệp (Hà Nội Xưa / A11) — 11:59:45 5/12/2026. */
+/* Nội dung thiệp (Hà Nội Xưa / A11) — 12:07:58 5/12/2026. */
 window.CARD_DATA = {
  "version": 1,
  "template": "Weading-A11",
@@ -249,26 +249,16 @@ window.CARD_DATA = {
    "scale": 1
   },
   "IMG_QR1": {
-   "url": "assets/uploads/qr1-12blniiq5r.webp",
+   "url": "assets/uploads/qr1-137zgg4rm7.webp",
    "offsetX": 0,
-   "offsetY": 31,
-   "scale": 1.35,
-   "desktop": {
-    "offsetX": 0,
-    "offsetY": 63,
-    "scale": 1.35
-   }
+   "offsetY": 0,
+   "scale": 1
   },
   "IMG_QR2": {
-   "url": "assets/uploads/qr2-mut7tvn3b.webp",
+   "url": "assets/uploads/qr2-1ql39h4f7j.webp",
    "offsetX": 0,
-   "offsetY": -60,
-   "scale": 1.75,
-   "desktop": {
-    "offsetX": 0,
-    "offsetY": -139,
-    "scale": 1.75
-   }
+   "offsetY": 0,
+   "scale": 1
   },
   "IMG_OG": {
    "url": "assets/uploads/og-aqlrzl4whz.webp",
