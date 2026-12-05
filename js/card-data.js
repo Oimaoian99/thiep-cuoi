@@ -1,4 +1,4 @@
-/* Nội dung thiệp (Hà Nội Xưa / A11) — 09:43:45 5/12/2026. */
+/* Nội dung thiệp (Hà Nội Xưa / A11) — 10:07:53 5/12/2026. */
 window.CARD_DATA = {
  "version": 1,
  "template": "Weading-A11",
@@ -269,6 +269,12 @@ window.CARD_DATA = {
     "offsetY": -139,
     "scale": 1.75
    }
+  },
+  "IMG_OG": {
+   "url": "assets/uploads/og-13goc8c563j.webp",
+   "offsetX": 0,
+   "offsetY": 0,
+   "scale": 1
   }
  },
  "album": [
