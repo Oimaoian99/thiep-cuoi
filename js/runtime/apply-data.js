@@ -351,8 +351,15 @@
         }).join('');
     }
 
-    /* ---- hidden sections & divider sync ---- */
-    (data.hiddenSections || []).forEach(function (id) {
+    /* ---- hidden sections & divider sync (supports ?qr=0 / ?noqr=1 / ?mung=0) ---- */
+    var qrParam = (qs.get('qr') || qs.get('mung') || '').toLowerCase();
+    var hideQrByUrl = qs.get('noqr') === '1' || qrParam === '0' || qrParam === 'false' || qrParam === 'off' || qrParam === 'no';
+    var hidden = (data.hiddenSections || []).slice();
+    if (hideQrByUrl && hidden.indexOf('SECTION_QR') < 0) hidden.push('SECTION_QR');
+    if (qrParam === '1' || qrParam === 'true' || qrParam === 'on') {
+        hidden = hidden.filter(function (id) { return id !== 'SECTION_QR'; });
+    }
+    hidden.forEach(function (id) {
         var s = $(id); if (s) s.classList.add('tmx-an');
     });
     function syncDividers() {
