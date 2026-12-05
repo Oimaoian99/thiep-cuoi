@@ -1,4 +1,4 @@
-/* Nội dung thiệp (Hà Nội Xưa / A11) — 09:39:34 5/12/2026. */
+/* Nội dung thiệp (Hà Nội Xưa / A11) — 09:43:45 5/12/2026. */
 window.CARD_DATA = {
  "version": 1,
  "template": "Weading-A11",
@@ -144,7 +144,7 @@ window.CARD_DATA = {
   "TXT_CHAN_XACNHAN": "Phú Thọ · Số đặc biệt",
   "TXT_XN_NHAN": "Điện tín hồi âm",
   "TXT_XN_TIEUDE": "Xác Nhận Tham Dự",
-  "TXT_XN_MOTA": "Để gia đình chuẩn bị chu đáo, xin Quý khách<br>vui lòng hồi âm trước ngày 15.12.2026",
+  "TXT_XN_MOTA": "Để gia đình chuẩn bị chu đáo, xin Quý khách<br>vui lòng hồi âm trước ngày 12.12.2026",
   "TXT_XN_COQUAN": "BƯU ĐIỆN PHÚ THỌ · PAR AVION",
   "TXT_XN_DIENTIN": "Điện tín hồi âm",
   "TXT_CHAN_LOICHUC": "Phú Thọ · Số đặc biệt",
