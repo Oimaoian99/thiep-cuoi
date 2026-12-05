@@ -1,4 +1,4 @@
-/* Nội dung thiệp (Hà Nội Xưa / A11) — 10:15:48 5/12/2026. */
+/* Nội dung thiệp (Hà Nội Xưa / A11) — 11:59:45 5/12/2026. */
 window.CARD_DATA = {
  "version": 1,
  "template": "Weading-A11",
@@ -159,7 +159,7 @@ window.CARD_DATA = {
   "TXT_QR1_VAI": "Chú Rể",
   "TXT_QR1_TK": "Cake<br>0394490068<br>HA VAN AN",
   "TXT_QR2_VAI": "Cô Dâu",
-  "TXT_QR2_TK": "ACB<br>2712 2026 88<br>PHAM NGOC HAN",
+  "TXT_QR2_TK": "ACB<br>25643697<br>CHU THI THUY",
   "TXT_CHAN_KET": "Phú Thọ · Số đặc biệt",
   "TXT_KET_NHANANH": "Phú Thọ, mùa cưới",
   "TXT_KET_NHAN": "Lời cuối",
