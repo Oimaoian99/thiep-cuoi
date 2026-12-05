@@ -117,11 +117,95 @@
         }
     }
 
-    /* ---- 2 địa điểm & ngày giờ trên Thiệp Báo Hỷ: Nhà trai / Nhà gái (data.inviteTabs) ---- */
+    /* ---- 2 địa điểm, ngày giờ & khung giờ mời riêng (?ca=1, ?ca=2…) trên Thiệp Báo Hỷ ---- */
+    var caParam = parseInt(qs.get('ca') || qs.get('gio') || qs.get('khung') || '0', 10) || 0;
+    var activeSlot = (Array.isArray(data.inviteSlots) && caParam >= 1 && caParam <= data.inviteSlots.length) ? data.inviteSlots[caParam - 1] : null;
+    var effectiveBen = (qs.get('ben') || (activeSlot && activeSlot.side) || '').toLowerCase();
+
     (function () {
         var IT = data.inviteTabs, oldBar = $('sgMoiTabs');
         if (oldBar) oldBar.parentNode.removeChild(oldBar);
-        if (!IT || !IT.on || !Array.isArray(IT.tabs) || !IT.tabs.length) return;
+        var hasTabs = !!(IT && IT.on && Array.isArray(IT.tabs) && IT.tabs.length);
+        if (!hasTabs && !activeSlot) return;
+
+        var THU_INV = ['Chủ Nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
+        var escInv = function (s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\r?\n/g, '<br>'); };
+        var htmlOf = function (id) { var el = $(id); var h = el ? (el.querySelector('.ladi-headline, .ladi-paragraph') || el) : null; return h ? h.innerHTML : ''; };
+        var base = {
+            gio: htmlOf('TXT_MOI_GIO'), thu: htmlOf('TXT_MOI_THU'), ngay: htmlOf('TXT_MOI_NGAY'),
+            thang: htmlOf('TXT_MOI_THANG'), nam: htmlOf('TXT_MOI_NAM'), am: htmlOf('TXT_MOI_AMLICH'),
+            kind: htmlOf('TXT_MOI_NOI'), name: htmlOf('TXT_MOI_NOI2'), note: htmlOf('TXT_MOI_BANG'), addr: htmlOf('TXT_MOI_DIACHI')
+        };
+
+        function applyInviteState(t, slot) {
+            t = t || {}; slot = slot || {};
+            var rTime = String(slot.time || '').trim() || String(t.time || '').trim();
+            var rDate = String(slot.date || '').trim() || String(t.date || '').trim();
+            var rLunar = String(slot.lunar || '').trim() || String(t.lunar || '').trim();
+            var rKind = String(slot.kind || '').trim() || String(t.kind || '').trim();
+            var rName = String(slot.name || '').trim() || String(t.name || '').trim();
+            var rNote = String(slot.note || '').trim() || String(t.note || '').trim();
+            var rAddr = String(slot.addr || '').trim() || String(t.addr || '').trim();
+
+            if (rTime) {
+                var hm = /^(\d{1,2}):(\d{2})$/.exec(rTime);
+                setText('TXT_MOI_GIO', hm ? (pad(+hm[1]) + ' giờ ' + pad(+hm[2])) : escInv(rTime));
+            } else if (base.gio) {
+                setText('TXT_MOI_GIO', base.gio);
+            }
+
+            if (rDate && /^\d{4}-\d{2}-\d{2}$/.test(rDate)) {
+                var dp = rDate.split('-').map(Number);
+                var wd = new Date(dp[0], dp[1] - 1, dp[2]).getDay();
+                setText('TXT_MOI_THU', THU_INV[wd]);
+                setText('TXT_MOI_NGAY', String(dp[2]));
+                setText('TXT_MOI_THANG', 'Tháng ' + dp[1]);
+                setText('TXT_MOI_NAM', String(dp[0]));
+                if (rLunar) setText('TXT_MOI_AMLICH', escInv(rLunar));
+                else if (base.am) setText('TXT_MOI_AMLICH', base.am);
+            } else {
+                if (base.thu) setText('TXT_MOI_THU', base.thu);
+                if (base.ngay) setText('TXT_MOI_NGAY', base.ngay);
+                if (base.thang) setText('TXT_MOI_THANG', base.thang);
+                if (base.nam) setText('TXT_MOI_NAM', base.nam);
+                if (base.am) setText('TXT_MOI_AMLICH', base.am);
+            }
+
+            setText('TXT_MOI_NOI', (rKind || hasTabs) ? escInv(rKind) : base.kind);
+            setText('TXT_MOI_NOI2', (rName || t.label || hasTabs) ? escInv(rName || t.label) : base.name);
+            setText('TXT_MOI_BANG', (rNote || hasTabs) ? escInv(rNote) : base.note);
+            setText('TXT_MOI_DIACHI', (rAddr || hasTabs) ? escInv(rAddr) : base.addr);
+            if (window.sgVuaMotDong) window.sgVuaMotDong();
+
+            var calA = $('BTN_ADDCAL'), calDate = (rDate && /^\d{4}-\d{2}-\d{2}$/.test(rDate)) ? rDate : (ev && ev.date);
+            if (calA && calDate) {
+                var p = calDate.split('-').map(Number), tm = ((ev && ev.time) || '18:00').split(':').map(Number);
+                if (rTime) {
+                    var mt = /(\d{1,2})\s*(?:giờ|:|h)\s*(\d{0,2})/i.exec(rTime);
+                    if (mt) { tm = [+mt[1], +(mt[2] || 0)]; }
+                }
+                var sUtc = new Date(Date.UTC(p[0], p[1] - 1, p[2], tm[0] - 7, tm[1] || 0));
+                var eUtc = new Date(sUtc.getTime() + 4 * 36e5);
+                var vKind = rKind || (!hasTabs ? (toPlainHtml(base.kind)) : ''), vName = rName || t.label || (!hasTabs ? toPlainHtml(base.name) : ''), vAddr = rAddr || (!hasTabs ? toPlainHtml(base.addr) : '');
+                var where = [[vKind, vName].filter(Boolean).join(' ').trim(), vAddr.replace(/\s+/g, ' ').trim()].filter(Boolean).join(', ');
+                var calTit = (UD.addCalendar && UD.addCalendar.BTN_ADDCAL && UD.addCalendar.BTN_ADDCAL.text) || 'Lễ cưới';
+                if (UD.addCalendar && UD.addCalendar.BTN_ADDCAL) {
+                    UD.addCalendar.BTN_ADDCAL.location = where;
+                    UD.addCalendar.BTN_ADDCAL.startDt = sUtc.toISOString().slice(0, 16);
+                    UD.addCalendar.BTN_ADDCAL.endDt = eUtc.toISOString().slice(0, 16);
+                }
+                var fmt = function (x) { return x.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
+                calA.href = 'https://calendar.google.com/calendar/u/0/r/eventedit?text=' + encodeURIComponent(calTit) +
+                    '&dates=' + fmt(sUtc) + '/' + fmt(eUtc) + '&details=' + encodeURIComponent('Trân trọng kính mời') + '&location=' + encodeURIComponent(where);
+            }
+        }
+        function toPlainHtml(h) { return String(h || '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '').trim(); }
+
+        if (!hasTabs) {
+            applyInviteState(null, activeSlot);
+            return;
+        }
+
         var anchor = $('TXT_MOI_VAOLUC') || $('TXT_MOI_TAI');
         if (!anchor || !anchor.parentNode) return;
         if (!document.getElementById('sg-moi-tabs-css')) {
@@ -136,11 +220,6 @@
                 '.sg-moi-tabs + #TXT_MOI_TAI{margin-top:14px}';
             document.head.appendChild(mst);
         }
-        var THU_INV = ['Chủ Nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
-        var escInv = function (s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\r?\n/g, '<br>'); };
-        var htmlOf = function (id) { var el = $(id); var h = el ? (el.querySelector('.ladi-headline, .ladi-paragraph') || el) : null; return h ? h.innerHTML : ''; };
-        var baseGio = htmlOf('TXT_MOI_GIO'), baseThu = htmlOf('TXT_MOI_THU'), baseNgay = htmlOf('TXT_MOI_NGAY'),
-            baseThang = htmlOf('TXT_MOI_THANG'), baseNam = htmlOf('TXT_MOI_NAM'), baseAm = htmlOf('TXT_MOI_AMLICH');
         var tabs = IT.tabs.map(function (t, i) {
             t = t || {};
             return {
@@ -154,72 +233,28 @@
                 addr: String(t.addr || '').trim()
             };
         });
+        var idx = parseInt(IT.def, 10) || 0;
+        var find = function (word) { for (var k = 0; k < tabs.length; k++) if (tabs[k].label.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').indexOf(word) >= 0) return k; return -1; };
+        if (effectiveBen === 'trai' || effectiveBen === '1') idx = find('trai') >= 0 ? find('trai') : 0;
+        else if (effectiveBen === 'gai' || effectiveBen === '2') idx = find('gai') >= 0 ? find('gai') : 1;
+        idx = Math.min(Math.max(idx, 0), tabs.length - 1);
+        var slotTabIdx = (activeSlot && activeSlot.side) ? (activeSlot.side === 'gai' ? (find('gai') >= 0 ? find('gai') : 1) : (find('trai') >= 0 ? find('trai') : 0)) : idx;
+
         var bar = document.createElement('div'), btns = [];
         bar.id = 'sgMoiTabs'; bar.className = 'sg-moi-tabs'; bar.setAttribute('role', 'tablist');
-        var pickInv = function (i) {
-            var t = tabs[i];
-            if (t.time) {
-                var hm = /^(\d{1,2}):(\d{2})$/.exec(t.time);
-                setText('TXT_MOI_GIO', hm ? (pad(+hm[1]) + ' giờ ' + pad(+hm[2])) : escInv(t.time));
-            } else if (baseGio) {
-                setText('TXT_MOI_GIO', baseGio);
-            }
-            if (t.date && /^\d{4}-\d{2}-\d{2}$/.test(t.date)) {
-                var dp = t.date.split('-').map(Number);
-                var wd = new Date(dp[0], dp[1] - 1, dp[2]).getDay();
-                setText('TXT_MOI_THU', THU_INV[wd]);
-                setText('TXT_MOI_NGAY', String(dp[2]));
-                setText('TXT_MOI_THANG', 'Tháng ' + dp[1]);
-                setText('TXT_MOI_NAM', String(dp[0]));
-                if (t.lunar) setText('TXT_MOI_AMLICH', escInv(t.lunar));
-                else if (baseAm) setText('TXT_MOI_AMLICH', baseAm);
-            } else {
-                if (baseThu) setText('TXT_MOI_THU', baseThu);
-                if (baseNgay) setText('TXT_MOI_NGAY', baseNgay);
-                if (baseThang) setText('TXT_MOI_THANG', baseThang);
-                if (baseNam) setText('TXT_MOI_NAM', baseNam);
-                if (baseAm) setText('TXT_MOI_AMLICH', baseAm);
-            }
-            setText('TXT_MOI_NOI', escInv(t.kind));
-            setText('TXT_MOI_NOI2', escInv(t.name || t.label));
-            setText('TXT_MOI_BANG', escInv(t.note));
-            setText('TXT_MOI_DIACHI', escInv(t.addr));
-            if (window.sgVuaMotDong) window.sgVuaMotDong();
-            var calA = $('BTN_ADDCAL'), calDate = (t.date && /^\d{4}-\d{2}-\d{2}$/.test(t.date)) ? t.date : (ev && ev.date);
-            if (calA && calDate) {
-                var p = calDate.split('-').map(Number), tm = ((ev && ev.time) || '18:00').split(':').map(Number);
-                if (t.time) {
-                    var mt = /(\d{1,2})\s*(?:giờ|:|h)\s*(\d{0,2})/i.exec(t.time);
-                    if (mt) { tm = [+mt[1], +(mt[2] || 0)]; }
-                }
-                var sUtc = new Date(Date.UTC(p[0], p[1] - 1, p[2], tm[0] - 7, tm[1] || 0));
-                var eUtc = new Date(sUtc.getTime() + 4 * 36e5);
-                var where = [[t.kind, t.name].filter(Boolean).join(' ').trim(), t.addr.replace(/\s+/g, ' ').trim()].filter(Boolean).join(', ');
-                var calTit = (UD.addCalendar && UD.addCalendar.BTN_ADDCAL && UD.addCalendar.BTN_ADDCAL.text) || 'Lễ cưới';
-                if (UD.addCalendar && UD.addCalendar.BTN_ADDCAL) {
-                    UD.addCalendar.BTN_ADDCAL.location = where;
-                    UD.addCalendar.BTN_ADDCAL.startDt = sUtc.toISOString().slice(0, 16);
-                    UD.addCalendar.BTN_ADDCAL.endDt = eUtc.toISOString().slice(0, 16);
-                }
-                var fmt = function (x) { return x.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
-                calA.href = 'https://calendar.google.com/calendar/u/0/r/eventedit?text=' + encodeURIComponent(calTit) +
-                    '&dates=' + fmt(sUtc) + '/' + fmt(eUtc) + '&details=' + encodeURIComponent('Trân trọng kính mời') + '&location=' + encodeURIComponent(where);
-            }
+        var pickInv = function (i, slotOverride) {
+            applyInviteState(tabs[i], slotOverride || null);
             btns.forEach(function (b, k) { b.classList.toggle('on', k === i); b.setAttribute('aria-selected', k === i ? 'true' : 'false'); });
         };
         tabs.forEach(function (t, i) {
             var b = document.createElement('button');
             b.type = 'button'; b.className = 'sg-moi-tab'; b.setAttribute('role', 'tab');
             b.textContent = t.label;
-            b.addEventListener('click', function () { pickInv(i); });
+            b.addEventListener('click', function () { pickInv(i, (activeSlot && i === slotTabIdx) ? activeSlot : null); });
             btns.push(b); bar.appendChild(b);
         });
         if (tabs.length > 1) anchor.parentNode.insertBefore(bar, anchor);
-        var ben = (qs.get('ben') || '').toLowerCase(), idx = parseInt(IT.def, 10) || 0;
-        var find = function (word) { for (var k = 0; k < tabs.length; k++) if (tabs[k].label.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').indexOf(word) >= 0) return k; return -1; };
-        if (ben === 'trai' || ben === '1') idx = find('trai') >= 0 ? find('trai') : 0;
-        else if (ben === 'gai' || ben === '2') idx = find('gai') >= 0 ? find('gai') : 1;
-        pickInv(Math.min(Math.max(idx, 0), tabs.length - 1));
+        pickInv(idx, activeSlot);
     })();
 
     /* ---- map ---- */
@@ -297,7 +332,7 @@
             btns.push(b); bar.appendChild(b);
         });
         if (tabs.length > 1) khung.parentNode.insertBefore(bar, khung);
-        var ben = (qs.get('ben') || '').toLowerCase(), idx = parseInt(MT.def, 10) || 0;
+        var ben = effectiveBen || (qs.get('ben') || '').toLowerCase(), idx = parseInt(MT.def, 10) || 0;
         var find = function (word) { for (var k = 0; k < tabs.length; k++) if (String(tabs[k].label || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').indexOf(word) >= 0) return k; return -1; };
         if (ben === 'trai' || ben === '1') idx = find('trai') >= 0 ? find('trai') : 0;
         else if (ben === 'gai' || ben === '2') idx = find('gai') >= 0 ? find('gai') : 1;

@@ -1,4 +1,4 @@
-/* Nội dung thiệp (Hà Nội Xưa / A11) — 13:03:44 5/12/2026. */
+/* Nội dung thiệp (Hà Nội Xưa / A11) — 13:16:31 5/12/2026. */
 window.CARD_DATA = {
  "version": 1,
  "template": "Weading-A11",
@@ -407,5 +407,29 @@ window.CARD_DATA = {
     "lunar": "(Tức ngày 3 tháng 11 năm Bính Ngọ)"
    }
   ]
- }
+ },
+ "inviteSlots": [
+  {
+   "label": "Nhà trai - Ca 1 (Tối 11/12)",
+   "side": "",
+   "date": "2026-12-11",
+   "time": "16:00",
+   "lunar": "(Tức ngày 3 tháng 11 năm Bính Ngọ)",
+   "kind": "",
+   "name": "",
+   "note": "",
+   "addr": ""
+  },
+  {
+   "label": "Nhà trai - Ca 2 (Trua 12/12)",
+   "side": "",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "lunar": "(Tức ngày 4 tháng 11 năm Bính Ngọ)",
+   "kind": "",
+   "name": "",
+   "note": "",
+   "addr": ""
+  }
+ ]
 };
